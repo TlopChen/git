@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29190, 2026-11-28 06:00:34
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29194, 2026-11-29 06:00:38
 000webhost.com
 01.org
 02weqj32.com
@@ -1155,6 +1155,7 @@ ai7995.site
 ai91porn.cc
 aiaa.org
 aiasahi.jp
+aicu.cc
 aidc.com.tw
 aihub.top
 aimei133.com
@@ -6826,6 +6827,7 @@ dandanplay.net
 dandanzan.cc
 danilo.to
 danke4china.net
+danmakus.com
 danmarkbeatsbydrdre.com
 danskpornofilm.com
 dansmovies.com
@@ -9486,6 +9488,7 @@ fc2ppv.tv
 fc2web.com
 fcacebook.com
 fcaebook.com
+fce.gg
 fcebook.com
 fcebookk.com
 fcfacebook.com
@@ -23291,6 +23294,7 @@ soylent.com
 soylentnews.org
 sp.cool
 spacebattles.com
+spacedesk.net
 spaceexplored.com
 spaceforce.mil
 spacely.com.au

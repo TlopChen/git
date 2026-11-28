@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 112808 rules, 2026-11-28 06:00:49
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 112809 rules, 2026-11-29 06:00:56
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -112601,6 +112601,7 @@ full:gonglchuangl.net
 full:gongyichuangyi.net
 full:gpb-hls.streamguys1.com
 full:gstatic-cn.com
+full:gstore.val.manlaxy.com
 full:gtm.oasisfeng.com
 full:hb2stream1.baoxinwen.com
 full:hindiabp-lh.akamaihd.net

@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28935 条, 2026-11-28 06:00:34 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28939 条, 2026-11-29 06:00:38 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -1425,6 +1425,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ai79
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ai91porn.cc comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aiaa.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aiasahi.jp comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aicu.cc comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aidc.com.tw comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aihub.top comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aimei133.com comment="ros-rules-auto"
@@ -6951,6 +6952,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=dand
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=dandanzan.cc comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=danilo.to comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=danke4china.net comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=danmakus.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=danmarkbeatsbydrdre.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=danskpornofilm.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=dansmovies.com comment="ros-rules-auto"
@@ -9583,6 +9585,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fc2p
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fc2web.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fcacebook.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fcaebook.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fce.gg comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fcebook.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fcebookk.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fcfacebook.com comment="ros-rules-auto"
@@ -23321,6 +23324,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=soyl
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=soylentnews.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=sp.cool comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=spacebattles.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=spacedesk.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=spaceexplored.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=spaceforce.mil comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=spacely.com.au comment="ros-rules-auto"

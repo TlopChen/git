@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29201 rules, generated 2026-11-28 06:00:34
+# proxy-domain OxiDNS domain_set, 29205 rules, generated 2026-11-29 06:00:38
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -1155,6 +1155,7 @@ domain:ai7995.site
 domain:ai91porn.cc
 domain:aiaa.org
 domain:aiasahi.jp
+domain:aicu.cc
 domain:aidc.com.tw
 domain:aihub.top
 domain:aimei133.com
@@ -6826,6 +6827,7 @@ domain:dandanplay.net
 domain:dandanzan.cc
 domain:danilo.to
 domain:danke4china.net
+domain:danmakus.com
 domain:danmarkbeatsbydrdre.com
 domain:danskpornofilm.com
 domain:dansmovies.com
@@ -9486,6 +9488,7 @@ domain:fc2ppv.tv
 domain:fc2web.com
 domain:fcacebook.com
 domain:fcaebook.com
+domain:fce.gg
 domain:fcebook.com
 domain:fcebookk.com
 domain:fcfacebook.com
@@ -23291,6 +23294,7 @@ domain:soylent.com
 domain:soylentnews.org
 domain:sp.cool
 domain:spacebattles.com
+domain:spacedesk.net
 domain:spaceexplored.com
 domain:spaceforce.mil
 domain:spacely.com.au
