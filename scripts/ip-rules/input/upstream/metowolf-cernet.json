@@ -1,7 +1,7 @@
 {
   "commit": "d01321cb742db8650c13a7580b1721e48411744b",
   "commit_time": 1795742435,
-  "fetched_at": 1795817750,
+  "fetched_at": 1795904145,
   "path": "data/isp/cernet.txt",
   "ref": "master",
   "repo": "metowolf/iplist",

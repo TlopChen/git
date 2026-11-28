@@ -1,10 +1,10 @@
 {
-  "commit": "15d8e5e564149dd77e79b24a3d7b9ff596d94183",
-  "commit_time": 1795779072,
-  "fetched_at": 1795817712,
+  "commit": "694f2ff3c1517a7e4bfe8f265752afd43f815e54",
+  "commit_time": 1795863681,
+  "fetched_at": 1795904112,
   "path": "china.txt",
   "ref": "ip-lists",
   "repo": "gaoyifan/china-operator-ip",
-  "sha256": "9b1014d886fe8d054fcd1231fd123452396367c134374aff300b740f73bdbd0a",
-  "url": "https://github.com/gaoyifan/china-operator-ip/blob/15d8e5e564149dd77e79b24a3d7b9ff596d94183/china.txt"
+  "sha256": "9f366bd1d5380854ed586100d5c7991e8ddeb74ba4b2f6c6afa624115639ed63",
+  "url": "https://github.com/gaoyifan/china-operator-ip/blob/694f2ff3c1517a7e4bfe8f265752afd43f815e54/china.txt"
 }

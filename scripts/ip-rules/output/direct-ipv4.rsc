@@ -1,7 +1,7 @@
 # IPv4 direct IP set; see scripts/ip-rules/README.md for source attribution.
 # Does not configure routes/BGP. Import must be serialized.
 {
-:local generation "ip-rules-auto:9e6aa339a23f9f79";
+:local generation "ip-rules-auto:d1980e451b659e1d";
 :local prefixes {
 "1.0.1.0/24";
 "1.0.2.0/23";
@@ -2218,7 +2218,7 @@
 "103.104.104.0/22";
 "103.104.152.0/22";
 "103.104.188.0/22";
-"103.104.198.0/23";
+"103.104.198.0/24";
 "103.104.252.0/22";
 "103.105.0.0/21";
 "103.105.12.0/22";
