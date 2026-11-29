@@ -7,12 +7,12 @@
     "53850": {
       "aggregated_ipv4_prefixes": 23,
       "asn": 53850,
-      "fetched_at": 1795904154,
+      "fetched_at": 1795990564,
       "observed_ipv4_prefixes": 92,
       "observed_ipv6_prefixes": 5,
-      "sha256": "5c0760a3b05daa49cc94269c9071f2889524cdf3b20992118301aed7d9a78e5d",
-      "snapshot_time": "2026-11-28T16:00:00",
-      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1795817754&min_peers_seeing=1"
+      "sha256": "88ba284b16372aa9aee74d5cc858098939968fab50288065100631f35083f8f6",
+      "snapshot_time": "2026-11-29T16:00:00",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1795904154&min_peers_seeing=1"
     }
   },
   "direct_nocm_prefixes": 7658,
@@ -48,9 +48,9 @@
       "unique_addresses": 7754354
     },
     "misaka-cn": {
-      "addresses": 282341888,
+      "addresses": 282342912,
       "prefixes": 3884,
-      "sha256": "54013bc1ac7434cb0f41fc6656580a20823849057b081959f6cc75359fff64d7",
+      "sha256": "e33c9ff605bbea6043fc85a6cd5ff78063f33ac4bd6ff96f758430ebca50ed80",
       "unique_addresses": 269568
     }
   },
@@ -60,12 +60,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1795904154,
+          "fetched_at": 1795990554,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "82b15a64e13c7329a65b58dfdd7599efcd552a4ae5d2614d9aac5b0e0fb5d050",
-          "snapshot_time": "2026-11-28T16:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1795817753&min_peers_seeing=1"
+          "sha256": "25ed64f68a2ae71dbf8a1421e345a74a4c2bbd69d08e5813cb081973dde10ee6",
+          "snapshot_time": "2026-11-29T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1795904153&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
