@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29205 rules, generated 2026-11-30 06:00:34
+# proxy-domain OxiDNS domain_set, 29206 rules, generated 2026-12-01 06:00:35
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -23042,6 +23042,7 @@ domain:sngb.ru
 domain:snjulebu.com
 domain:snk-corp.co.jp
 domain:snk-corp.info
+domain:snkesports.com
 domain:snkplaymore.info
 domain:snmc.io
 domain:snow.me

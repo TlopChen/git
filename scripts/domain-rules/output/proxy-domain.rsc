@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28939 条, 2026-11-30 06:00:34 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28940 条, 2026-12-01 06:00:35 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -23073,6 +23073,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=sngb
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snjulebu.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snk-corp.co.jp comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snk-corp.info comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snkesports.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snkplaymore.info comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snmc.io comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=snow.me comment="ros-rules-auto"
