@@ -1,29 +1,29 @@
 {
-  "cn_effective_prefixes": 6292,
-  "cn_union_prefixes": 6292,
-  "direct_addresses": 352661106,
-  "direct_addresses_outside_ct_cm": 200535882,
+  "cn_effective_prefixes": 6290,
+  "cn_union_prefixes": 6290,
+  "direct_addresses": 352660338,
+  "direct_addresses_outside_ct_cm": 200535114,
   "direct_asns": {
     "53850": {
-      "aggregated_ipv4_prefixes": 23,
+      "aggregated_ipv4_prefixes": 24,
       "asn": 53850,
-      "fetched_at": 1796076961,
-      "observed_ipv4_prefixes": 92,
+      "fetched_at": 1796163359,
+      "observed_ipv4_prefixes": 93,
       "observed_ipv6_prefixes": 5,
-      "sha256": "011b4d3458efb0e8c4dd513239cb5d5c9f8e6dfca4d4710fc1dffa67f4a275ed",
-      "snapshot_time": "2026-11-30T16:00:00",
-      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1795990560&min_peers_seeing=1"
+      "sha256": "3984808b68473b6fabd55466e2659e39a1ae5a3a69d7d438c3ece25ce35751f8",
+      "snapshot_time": "2026-12-01T16:00:00",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1796076957&min_peers_seeing=1"
     }
   },
-  "direct_nocm_prefixes": 7650,
-  "direct_noct_prefixes": 6924,
-  "direct_prefixes": 6330,
+  "direct_nocm_prefixes": 7649,
+  "direct_noct_prefixes": 6923,
+  "direct_prefixes": 6329,
   "excluded_prefixes": 22,
   "existing_ct_cm_unique_prefixes": 4573,
-  "extra_outside_cn_prefixes": 38,
+  "extra_outside_cn_prefixes": 39,
   "ipv4_only": true,
   "list": "DIRECT_IP",
-  "manual_asn_prefixes": 23,
+  "manual_asn_prefixes": 24,
   "manual_conflicts": [],
   "manual_conflicts_prefixes": 0,
   "manual_ipv4_addresses": 3840,
@@ -39,19 +39,19 @@
       "addresses": 344316413,
       "prefixes": 6226,
       "sha256": "9f366bd1d5380854ed586100d5c7991e8ddeb74ba4b2f6c6afa624115639ed63",
-      "unique_addresses": 3334334
+      "unique_addresses": 3335358
     },
     "metowolf-cn": {
       "addresses": 348862060,
       "prefixes": 5571,
       "sha256": "485b8a17e2f47dc01b3d91bb2441105f0ba51ea3653fbf79ffa193a74dcf93ed",
-      "unique_addresses": 7762546
+      "unique_addresses": 7762290
     },
     "misaka-cn": {
-      "addresses": 282331904,
-      "prefixes": 3876,
-      "sha256": "7ebff1a5a8d4435c827304e644e9776c1c92439eaff2be4ae2c86d5318140254",
-      "unique_addresses": 264704
+      "addresses": 282330112,
+      "prefixes": 3874,
+      "sha256": "6566af09cad0167fe4a0d559b78b4687164fde087f6d0ea698d33189c96c7980",
+      "unique_addresses": 263680
     }
   },
   "tables": {
@@ -60,12 +60,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1796076960,
+          "fetched_at": 1796163357,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "a9cc617d99eff06e629080381deede1821c8673720f53273d11d90d47d4e868d",
-          "snapshot_time": "2026-11-30T16:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1795990559&min_peers_seeing=1"
+          "sha256": "fb9c7a08554f306f02450614e1a86a015e73d9f10d21c8a1efbcba93bbe420f7",
+          "snapshot_time": "2026-12-01T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1796076956&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
@@ -152,7 +152,9 @@
       ]
     }
   },
-  "upstream_addresses": 352593522,
-  "upstream_prefixes": 6292,
-  "warnings": []
+  "upstream_addresses": 352592498,
+  "upstream_prefixes": 6290,
+  "warnings": [
+    "gaoyifan-cn: ValueError: gaoyifan-cn: source coverage changed by more than 15%"
+  ]
 }
