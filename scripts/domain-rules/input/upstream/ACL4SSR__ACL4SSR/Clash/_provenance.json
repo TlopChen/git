@@ -2,7 +2,7 @@
  "Clash/ChinaDomain.list": {
   "branch": "master",
   "bytes": 17486,
-  "fetched_at": "2026-12-02 06:00:55+0800",
+  "fetched_at": "2026-12-03 06:00:55+0800",
   "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
   "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list"
  }

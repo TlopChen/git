@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28940 条, 2026-12-02 06:00:40 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28941 条, 2026-12-03 06:00:39 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -1715,6 +1715,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alib
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alibabacloud.com.my comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alibabacloud.com.sg comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alibabacloud.com.tw comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alibabacloudsso.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alicejapan.co.jp comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alicloud.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=aliengu.com comment="ros-rules-auto"
