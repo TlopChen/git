@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28941 条, 2026-12-03 06:00:39 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28943 条, 2026-12-04 06:00:37 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -26168,6 +26168,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=viac
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=viber.co comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=viber.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=viber.me comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vibes.ai comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vica.info comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=victimsofcommunism.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vid.me comment="ros-rules-auto"
@@ -28550,6 +28551,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yazh
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yb-payment.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yccdn.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yclients.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yclients.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ycombinator.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ydb.tech comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ydn.com.tw comment="ros-rules-auto"

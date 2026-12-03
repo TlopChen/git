@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29207 rules, generated 2026-12-03 06:00:39
+# proxy-domain OxiDNS domain_set, 29209 rules, generated 2026-12-04 06:00:37
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -26153,6 +26153,7 @@ domain:viacomcbspressexpress.com
 domain:viber.co
 domain:viber.com
 domain:viber.me
+domain:vibes.ai
 domain:vica.info
 domain:victimsofcommunism.org
 domain:vid.me
@@ -28543,6 +28544,7 @@ domain:yazhouse8.com
 domain:yb-payment.ru
 domain:yccdn.ru
 domain:yclients.com
+domain:yclients.ru
 domain:ycombinator.com
 domain:ydb.tech
 domain:ydgal.com

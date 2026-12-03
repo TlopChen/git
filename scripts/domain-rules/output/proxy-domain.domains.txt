@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29196, 2026-12-03 06:00:39
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29198, 2026-12-04 06:00:37
 000webhost.com
 01.org
 02weqj32.com
@@ -26153,6 +26153,7 @@ viacomcbspressexpress.com
 viber.co
 viber.com
 viber.me
+vibes.ai
 vica.info
 victimsofcommunism.org
 vid.me
@@ -28543,6 +28544,7 @@ yazhouse8.com
 yb-payment.ru
 yccdn.ru
 yclients.com
+yclients.ru
 ycombinator.com
 ydb.tech
 ydgal.com
