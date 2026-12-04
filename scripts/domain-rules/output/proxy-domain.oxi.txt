@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29209 rules, generated 2026-12-04 06:00:37
+# proxy-domain OxiDNS domain_set, 29210 rules, generated 2026-12-05 06:00:36
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -19761,6 +19761,7 @@ domain:paysitesreviews.net
 domain:paywb.com
 domain:paywb.ru
 domain:payypal.com
+domain:payzonaecom.com
 domain:pbabes.com
 domain:pbjar1205.pro
 domain:pbs.org
