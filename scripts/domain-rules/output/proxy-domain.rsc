@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28944 条, 2026-12-05 06:00:36 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28949 条, 2026-12-06 06:00:40 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -19260,6 +19260,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=opac
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=open.com.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openai.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openai.org comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openaimerge.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openallweb.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openamt.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=openapiplatform.com comment="ros-rules-auto"
@@ -21057,6 +21058,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qcmo
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qcomgeo2.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qctconnect.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qdiehzz7.me comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qgcmz.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qgirl.com.tw comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qhigh.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qi-gong.me comment="ros-rules-auto"
@@ -22218,6 +22220,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=seap
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=seapuff.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=search.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=search.xxx comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=searchgpt.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=searchlightpictures.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=searchtruth.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=searx.me comment="ros-rules-auto"
@@ -26893,6 +26896,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wacc
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wadax.ne.jp comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=waffle1999.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wahas.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=waifulabs.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=waigaobu.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=waikeung.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wailaike.net comment="ros-rules-auto"
@@ -27960,6 +27964,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--ruq8a011kt6y.xn--hxt814e comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--sgt856gbjl.cc comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--sjqr38j.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--tiq30f9x7a5ym3tz.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--tkry91n.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--u2u927b.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=xn--ubt498knmf.com comment="ros-rules-auto"

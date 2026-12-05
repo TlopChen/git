@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29199, 2026-12-05 06:00:36
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29204, 2026-12-06 06:00:40
 000webhost.com
 01.org
 02weqj32.com
@@ -19212,6 +19212,7 @@ opac-project.eu
 open.com.hk
 openai.com
 openai.org
+openaimerge.com
 openallweb.com
 openamt.com
 openapiplatform.com
@@ -21022,6 +21023,7 @@ qcmod.xyz
 qcomgeo2.com
 qctconnect.com
 qdiehzz7.me
+qgcmz.com
 qgirl.com.tw
 qhigh.com
 qi-gong.me
@@ -22184,6 +22186,7 @@ seaporn.org
 seapuff.com
 search.com
 search.xxx
+searchgpt.com
 searchlightpictures.com
 searchtruth.com
 searx.me
@@ -26879,6 +26882,7 @@ waccas.com
 wadax.ne.jp
 waffle1999.com
 wahas.com
+waifulabs.com
 waigaobu.com
 waikeung.org
 wailaike.net
@@ -27952,6 +27956,7 @@ xn--r8jwklh769hk43amcfoyl3z3a.com
 xn--ruq8a011kt6y.xn--hxt814e
 xn--sgt856gbjl.cc
 xn--sjqr38j.com
+xn--tiq30f9x7a5ym3tz.com
 xn--tkry91n.com
 xn--u2u927b.com
 xn--ubt498knmf.com
