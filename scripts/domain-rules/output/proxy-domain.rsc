@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28949 条, 2026-12-06 06:00:40 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28955 条, 2026-12-07 06:00:38 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -5303,6 +5303,9 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybi
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.biz comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.cloud comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.eu comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.kz comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybit.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bybitglobal.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bycbe.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bycsi.com comment="ros-rules-auto"
@@ -9661,7 +9664,9 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fetl
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fevernet.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ff.im comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ffacebook.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ffbbbdc6d3c353211fe2ba39c9f744cd.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ffddff.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ffe390afd658c19dcbf707e0597b846d.de comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fffdm.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fffff.at comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=fffucked.com comment="ros-rules-auto"
@@ -27574,6 +27579,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wsjm
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wsjplus.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wsjshop.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wsjwine.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wsot2022.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wtbn.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wtfpass.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wtfpeople.com comment="ros-rules-auto"
