@@ -1,4 +1,4 @@
-# proxy-domain exact-domains (fully qualified host) 11, 2026-12-09 06:00:38
+# proxy-domain exact-domains (fully qualified host) 11, 2026-12-10 06:00:41
 ai.google.dev
 alkalimakersuite-pa.clients6.google.com
 browser-intake-datadoghq.com
