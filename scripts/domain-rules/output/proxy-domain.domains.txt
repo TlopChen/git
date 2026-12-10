@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29210, 2026-12-10 06:00:41
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29214, 2026-12-11 06:00:39
 000webhost.com
 01.org
 02weqj32.com
@@ -6267,7 +6267,6 @@ collins.co.uk
 collins.in
 collinsdictionary.com
 colombianas.webcam
-colorado.edu
 colorfulpalette.org
 colorfulstage.com
 colorme-repeat.jp
@@ -12368,6 +12367,7 @@ hkjp.org
 hklft.com
 hklts.org.hk
 hkmap.live
+hko.hk
 hkong.hk
 hkopentv.com
 hkpeanut.com
@@ -21160,6 +21160,8 @@ qwant.com
 qwant.de
 qwant.fr
 qwant.it
+qwen.ai
+qwenlm.ai
 qx.net
 qxbbs.org
 qysg.cc
@@ -23013,6 +23015,7 @@ smbctb.co.jp
 smbfin.ru
 smchbooks.com
 smedevelopmentbank.com.mm
+smg.gov.mo
 smh.com.au
 smhric.org
 smith.edu
@@ -23628,6 +23631,7 @@ stc-server.com
 stc.com.sa
 stcroixmosquito.com
 stcroixmosquitoproject.com
+stdtime.gov.hk
 stealthex.io
 steam-api.com
 steam-chat.com

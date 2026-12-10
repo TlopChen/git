@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29221 rules, generated 2026-12-10 06:00:41
+# proxy-domain OxiDNS domain_set, 29225 rules, generated 2026-12-11 06:00:39
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -6267,7 +6267,6 @@ domain:collins.co.uk
 domain:collins.in
 domain:collinsdictionary.com
 domain:colombianas.webcam
-domain:colorado.edu
 domain:colorfulpalette.org
 domain:colorfulstage.com
 domain:colorme-repeat.jp
@@ -12368,6 +12367,7 @@ domain:hkjp.org
 domain:hklft.com
 domain:hklts.org.hk
 domain:hkmap.live
+domain:hko.hk
 domain:hkong.hk
 domain:hkopentv.com
 domain:hkpeanut.com
@@ -21160,6 +21160,8 @@ domain:qwant.com
 domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
+domain:qwen.ai
+domain:qwenlm.ai
 domain:qx.net
 domain:qxbbs.org
 domain:qysg.cc
@@ -23013,6 +23015,7 @@ domain:smbctb.co.jp
 domain:smbfin.ru
 domain:smchbooks.com
 domain:smedevelopmentbank.com.mm
+domain:smg.gov.mo
 domain:smh.com.au
 domain:smhric.org
 domain:smith.edu
@@ -23628,6 +23631,7 @@ domain:stc-server.com
 domain:stc.com.sa
 domain:stcroixmosquito.com
 domain:stcroixmosquitoproject.com
+domain:stdtime.gov.hk
 domain:stealthex.io
 domain:steam-api.com
 domain:steam-chat.com

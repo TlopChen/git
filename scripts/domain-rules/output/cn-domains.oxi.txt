@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113046 rules, 2026-12-10 06:00:57
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113038 rules, 2026-12-11 06:00:59
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -29129,6 +29129,7 @@ domain:discuz.vip
 domain:discuzfans.net
 domain:discuzlab.com
 domain:disenjn.com
+domain:dishang.com
 domain:dishen.com
 domain:dishuge.com
 domain:dishuizhijia.com
@@ -35772,7 +35773,6 @@ domain:ftourcn.com
 domain:ftp.pet
 domain:ftsafe.com
 domain:ftsfund.com
-domain:ftsup.com
 domain:ftswcc.com
 domain:fttrs.com
 domain:ftuan.com
@@ -40522,7 +40522,6 @@ domain:gxasjn.com
 domain:gxawjmy.com
 domain:gxaxjy.com
 domain:gxaxpc.com
-domain:gxb.icu
 domain:gxb.io
 domain:gxbaichen.com
 domain:gxbaidu.net
@@ -59864,6 +59863,7 @@ domain:laizhoujob.com
 domain:laizi.net
 domain:lajoson.com
 domain:lakala.com
+domain:lakecn.com
 domain:lalaba.com
 domain:lalavision.com
 domain:lalawaimai.com
@@ -62447,7 +62447,6 @@ domain:lnldsw.com
 domain:lnlib.net
 domain:lnlon-zdh.com
 domain:lnlotto.com
-domain:lnme1q1qa.com
 domain:lnmtc.com
 domain:lnmu3h.com
 domain:lnnoo.com
@@ -78402,7 +78401,6 @@ domain:rsl.cc
 domain:rslg-china.com
 domain:rsm.download.prss.microsoft.com
 domain:rsmods.cc
-domain:rsmods.me
 domain:rsmods.net
 domain:rsnschina.com
 domain:rsplcdcs.com
@@ -81878,7 +81876,6 @@ domain:shhyanqing.com
 domain:shhyhy.com
 domain:shhzcj.com
 domain:shi-ming.com
-domain:shiabank.com
 domain:shianzhixuan.com
 domain:shibaili.com
 domain:shibangchina.com
@@ -88094,7 +88091,6 @@ domain:taolx.com
 domain:taomanhua.com
 domain:taomee.com
 domain:taomeixie.com
-domain:taomike.com
 domain:taoming.com
 domain:taomingshi.com
 domain:taomingyan.com
@@ -88238,7 +88234,6 @@ domain:tazts.com
 domain:tb-whatsapp.com
 domain:tb.biz
 domain:tb.pub
-domain:tb4gv2cp5z.com
 domain:tb58.net
 domain:tbaas.tech
 domain:tbadc.com
@@ -89068,7 +89063,6 @@ domain:tesoon.com
 domain:test-cignacmb.com
 domain:test-relay-service.djicdn.com
 domain:test.codata.lenovo.com
-domain:test.qi.lenovo.com
 domain:testbird.com
 domain:testcoo.com
 domain:testeb.com
@@ -99614,7 +99608,6 @@ domain:xianyuwang.com
 domain:xianyuyouxi.com
 domain:xianzhanget.com
 domain:xianzhi.net
-domain:xianzhice.com
 domain:xianzhid.com
 domain:xianzhongwang.com
 domain:xianzidaer.com
@@ -101377,7 +101370,6 @@ domain:xmfev.com
 domain:xmfish.com
 domain:xmfls.net
 domain:xmfunny.com
-domain:xmfxgjzx.com
 domain:xmgd.com
 domain:xmgouemc.com
 domain:xmgps.com

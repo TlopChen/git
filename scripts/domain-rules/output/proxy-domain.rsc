@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28955 条, 2026-12-10 06:00:41 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28959 条, 2026-12-11 06:00:39 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -6459,7 +6459,6 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=coll
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=collins.in comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=collinsdictionary.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=colombianas.webcam comment="ros-rules-auto"
-add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=colorado.edu comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=colorfulpalette.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=colorfulstage.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=colorme-repeat.jp comment="ros-rules-auto"
@@ -12452,6 +12451,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hkjp
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hklft.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hklts.org.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hkmap.live comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hko.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hkong.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hkopentv.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=hkpeanut.com comment="ros-rules-auto"
@@ -21195,6 +21195,8 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwan
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwant.de comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwant.fr comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwant.it comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwen.ai comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qwenlm.ai comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qx.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qxbbs.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=qysg.cc comment="ros-rules-auto"
@@ -23044,6 +23046,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smbc
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smbfin.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smchbooks.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smedevelopmentbank.com.mm comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smg.gov.mo comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smh.com.au comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smhric.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=smith.edu comment="ros-rules-auto"
@@ -23656,6 +23659,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stc-
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stc.com.sa comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stcroixmosquito.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stcroixmosquitoproject.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stdtime.gov.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=stealthex.io comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=steam-api.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=steam-chat.com comment="ros-rules-auto"
