@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29225 rules, generated 2026-12-11 06:00:39
+# proxy-domain OxiDNS domain_set, 29225 rules, generated 2026-12-12 06:00:30
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com

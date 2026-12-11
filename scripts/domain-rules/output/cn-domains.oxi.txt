@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113038 rules, 2026-12-11 06:00:59
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113041 rules, 2026-12-12 06:00:48
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -16539,6 +16539,7 @@ domain:bjxyjy.com
 domain:bjxzlou.com
 domain:bjyah.com
 domain:bjyald.com
+domain:bjybzjx.com
 domain:bjyc.online
 domain:bjycwa.com
 domain:bjycxh.com
@@ -16807,6 +16808,7 @@ domain:bluetime.com
 domain:bluetowngroup.com
 domain:bluetrum.com
 domain:bluewhaleremote.com
+domain:blueyeeeee.xyz
 domain:bluezz.net
 domain:blurdev.com
 domain:blw.moe
@@ -87431,6 +87433,7 @@ domain:sztaijier.com
 domain:sztalent.org
 domain:sztanzo.com
 domain:sztara.com
+domain:sztbkj.com
 domain:sztc.com
 domain:sztcg.com
 domain:sztd123.com
