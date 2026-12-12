@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113041 rules, 2026-12-12 06:00:48
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113042 rules, 2026-12-13 06:00:58
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -107967,6 +107967,7 @@ domain:z701.com
 domain:z7xz.com
 domain:z82a3814j5.com
 domain:z888.net
+domain:z8api.com
 domain:z8cqv59kh3ip.com
 domain:z8q.cc
 domain:z99.biz

@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29225 rules, generated 2026-12-12 06:00:30
+# proxy-domain OxiDNS domain_set, 29226 rules, generated 2026-12-13 06:00:39
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -5001,6 +5001,7 @@ domain:buycheapbeatsbydreshop.com
 domain:buycheapbeatsdreuk.com
 domain:buydrdrebeatbox.com
 domain:buyfast-paysmart.net
+domain:buygpt.pro
 domain:buyingfacebooklikes.com
 domain:buyitnow.com
 domain:buyitnow.net
