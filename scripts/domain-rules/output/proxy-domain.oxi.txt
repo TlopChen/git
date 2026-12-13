@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29226 rules, generated 2026-12-13 06:00:39
+# proxy-domain OxiDNS domain_set, 29227 rules, generated 2026-12-14 06:00:36
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -21162,6 +21162,7 @@ domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
 domain:qwen.ai
+domain:qwen.com
 domain:qwenlm.ai
 domain:qx.net
 domain:qxbbs.org

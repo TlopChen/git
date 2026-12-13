@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29215, 2026-12-13 06:00:39
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29216, 2026-12-14 06:00:36
 000webhost.com
 01.org
 02weqj32.com
@@ -21162,6 +21162,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwen.ai
+qwen.com
 qwenlm.ai
 qx.net
 qxbbs.org
