@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113042 rules, 2026-12-14 06:00:54
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113042 rules, 2026-12-15 06:00:48
 domain:0.zone
 domain:00.net
 domain:000.link
