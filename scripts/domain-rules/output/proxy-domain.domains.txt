@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29216, 2026-12-15 06:00:32
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29219, 2026-12-16 06:00:36
 000webhost.com
 01.org
 02weqj32.com
@@ -1421,6 +1421,7 @@ alexanderstreet.com
 alexlur.org
 alfa.me
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 alfera.com.hk
@@ -24018,6 +24019,7 @@ t-msedge.net
 t-ofp.ru
 t-pulse.ru
 t-splines.com
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -24163,6 +24165,7 @@ taylorandfrancis.com
 taylorfrancis.com
 tb-esim.ru
 tb.pro
+tb.ru
 tbank-online.com
 tbank.ru
 tbcollege.org

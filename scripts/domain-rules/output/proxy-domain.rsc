@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28961 条, 2026-12-15 06:00:32 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28964 条, 2026-12-16 06:00:36 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -1685,6 +1685,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alex
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alexlur.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfa.me comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfabank.ru comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfabank.sale comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfabank.st comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfadirect.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=alfera.com.hk comment="ros-rules-auto"
@@ -24044,6 +24045,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-ms
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-ofp.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-pulse.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-splines.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-static-wv.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-static.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-stekovka.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=t-tech.dev comment="ros-rules-auto"
@@ -24189,6 +24191,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tayl
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=taylorfrancis.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tb-esim.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tb.pro comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tb.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tbank-online.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tbank.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tbcollege.org comment="ros-rules-auto"
