@@ -1,4 +1,4 @@
-#cn-cernet — 396 条, 2026-12-04 06:15:52 由 ip-rules/gen_direct.py 生成
+#cn-cernet — 397 条, 2026-12-16 15:07:00 由 ip-rules/gen_direct.py 生成
 # ROS 拉取: /tool fetch url="http://192.168.40.1:18080/ros/cn-cernet.rsc" mode=http
 #         /import file-name=cn-cernet.rsc
 /ip firewall address-list
@@ -87,6 +87,7 @@ add list=CC address=103.115.120.0/22
 add list=CC address=103.137.60.0/24
 add list=CC address=103.152.186.0/23
 add list=CC address=103.165.110.0/23
+add list=CC address=103.242.128.0/23
 add list=CC address=103.252.172.0/22
 add list=CC address=110.64.206.0/24
 add list=CC address=110.65.144.0/23
