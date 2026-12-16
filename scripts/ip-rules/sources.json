@@ -1,17 +1,6 @@
 {
   "ros_list": "DIRECT_IP",
   "sources": {
-    "gaoyifan-cn": {
-      "kind": "cidr",
-      "repo": "gaoyifan/china-operator-ip",
-      "ref": "ip-lists",
-      "path": "china.txt",
-      "min_prefixes": 1000,
-      "max_prefixes": 30000,
-      "min_addresses": 100000000,
-      "max_addresses": 650000000,
-      "max_age_days": 14
-    },
     "misaka-cn": {
       "kind": "cidr",
       "repo": "misakaio/chnroutes2",
@@ -100,7 +89,6 @@
     }
   },
   "direct_sources": [
-    "gaoyifan-cn",
     "misaka-cn",
     "metowolf-cn"
   ],

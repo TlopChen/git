@@ -16,7 +16,7 @@
 
 组装顺序（报告 precedence 同名输出）：
 
-  ① 上游源：CN 直连三源并集（gaoyifan/misaka/metowolf）；
+  ① 上游源：CN 直连双源并集（misaka/metowolf）；
   ② 手工层：input/manual/include-ipv4.txt + direct_asns（RIPE RIS 整 ASN）；
   ③ 排除层：input/manual/exclude-ipv4.txt + blacklist 表地址（强制代理优先）；
   ④ 派生：DIRECT_IP_NOCM / DIRECT_IP_NOCT（减 cn-mobile / cn-telecom 地址）。
@@ -447,7 +447,7 @@ def main():
         if name not in TABLE_OUTPUTS:
             warnings.append(f'table {name}: 未在 TABLE_OUTPUTS 登记（仅影响提示）')
 
-    # ② 直连表：上游 CN 三源 ∪ 手工层，再减排除层
+    # ② 直连表：上游 CN 双源 ∪ 手工层，再减排除层
     from asn_sources import load_asn
     upstream = list(ip.collapse_addresses(
         [n for sid in cfg.get('direct_sources', []) for n in parsed[sid]]))

@@ -39,7 +39,6 @@ scripts/ip-rules/
 
 | 源 | 输入 | 用途 |
 |---|---|---|
-| [gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) | `ip-lists:china.txt` | 直连底表：国内 BGP/运营商分类和项目兜底，日更 |
 | [misakaio/chnroutes2](https://github.com/misakaio/chnroutes2) | `master:chnroutes.txt` | 直连底表：BGP 收集器聚合补充，小时更 |
 | [metowolf/iplist](https://github.com/metowolf/iplist) | `master:data/special/china.txt` | 直连底表：中国内地地理库补充；内地专用表，不是厂商全球 ASN |
 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | `release:cncidr.txt` | `cn.rsc`（ROS 表 CN） |
@@ -50,7 +49,7 @@ scripts/ip-rules/
 | AS51894（RIPE RIS） | `stat.ripe.net` announced-prefixes | `blacklist.rsc`：Mikrotikls 公告段 |
 | AS53850（RIPE RIS） | 同上 | 直连表的整 ASN 例外（速方云） |
 
-直连底表采用三源并集，倾向减少漏直连；任一源的误分类也可能进入结果，不代表每个 IP 均经本地宽带实测。`direct-ipv4-report.json` 列出各源覆盖和独有地址量，误判用 `input/manual/exclude-ipv4.txt` 纠正。不叠加实际同源的包装列表；不按整个云厂商/CDN 的全球 ASN 放行。
+直连底表采用双源并集，倾向减少漏直连；任一源的误分类也可能进入结果，不代表每个 IP 均经本地宽带实测。`direct-ipv4-report.json` 列出各源覆盖和独有地址量，误判用 `input/manual/exclude-ipv4.txt` 纠正。不叠加实际同源的包装列表；不按整个云厂商/CDN 的全球 ASN 放行。
 
 加减上游、调整表或 ASN **只改 `sources.json`**（本管线用已配置的 GitHub SSH 直取需要的文件，不经过 `_infra` 的 mirror 白名单）。原始文件、commit、SHA256、抓取时间保存在 `input/upstream/`；缓存目录 `/var/cache/ip-rules-upstreams`。
 
@@ -58,7 +57,7 @@ scripts/ip-rules/
 
 生成时按固定层次组装（代码 `assemble()`，报告 `precedence` 同名输出）：
 
-1. **上游源（权威底表）**：`sources.json` 的 CN 三源并集；单源条数与覆盖量有上下限校验。
+1. **上游源（权威底表）**：`sources.json` 的 CN 双源并集；单源条数与覆盖量有上下限校验。
 2. **手工层**：`input/manual/include-ipv4.txt` 的手工 CIDR + `direct_asns` 整 ASN 公告。手工是"在源之上加例外"，不会删除源里的条目。
 3. **排除层（优先于前两层）**：`input/manual/exclude-ipv4.txt` + `blacklist.rsc` 对应地址集合（强制代理语义）。被排除层吃掉的手工/源条目会写进报告 `manual_conflicts`，不静默失效。
 4. **派生兜底表**：`DIRECT_IP_NOCM`（减移动网段）/ `DIRECT_IP_NOCT`（减电信网段），只用于两条家宽线路各自承载"不属于对端运营商"的前缀，不是新的权威来源。
@@ -79,7 +78,7 @@ scripts/ip-rules/
 | 输出 | 内容 | ROS 表名 |
 |---|---|---|
 | `output/direct-ipv4.txt` | 完整可用直连集合，纯 CIDR 无注释 | — |
-| `output/direct-cn-ipv4.txt` | 直连底表（CN 三源并集）减去排除 | — |
+| `output/direct-cn-ipv4.txt` | 直连底表（CN 双源并集）减去排除 | — |
 | `output/direct-manual-ipv4.txt` | 手工层（include + direct_asns） | — |
 | `output/direct-extra-ipv4.txt` | 手工层中超出直连底表与排除集合的部分 | — |
 | `output/direct-excluded-ipv4.txt` | 本次排除集合 | — |
@@ -123,7 +122,7 @@ cd /root/git/scripts/ip-rules && python3 -m unittest -v test_direct test_asn
 
 ## 数据归属
 
-上游保留各自版权与许可，来源链接及快照 commit 可追溯；许可文本见 `licenses/`。misaka LICENSE 为 CC BY-SA 4.0（其旧 README 链接仍指 2.0），含其数据的聚合衍生产物采用 CC BY-SA 4.0：https://creativecommons.org/licenses/by-sa/4.0/ 。对上游数据的改动为筛选、规范化、合并、地址差集及 ROS 格式转换。gaoyifan 与 V2Ray 的 MIT 许可随附；metowolf 源未找到根目录 LICENSE，保留来源署名与原始数据，不声称重新许可该源。
+上游保留各自版权与许可，来源链接及快照 commit 可追溯；许可文本见 `licenses/`。misaka LICENSE 为 CC BY-SA 4.0（其旧 README 链接仍指 2.0），含其数据的聚合衍生产物采用 CC BY-SA 4.0：https://creativecommons.org/licenses/by-sa/4.0/ 。对上游数据的改动为筛选、规范化、合并、地址差集及 ROS 格式转换。V2Ray 的 MIT 许可随附；metowolf 源未找到根目录 LICENSE，保留来源署名与原始数据，不声称重新许可该源。
 
 ## AS53850 整 ASN 直连（2026-09-27 用户明确授权）
 
