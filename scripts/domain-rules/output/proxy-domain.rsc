@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 28964 条, 2026-12-16 06:00:36 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 28971 条, 2026-12-17 06:00:36 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -24812,6 +24812,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=time
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timestalks.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timeweb.cloud comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timeweb.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timeweb.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timeweb.tech comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timewebcloud.kz comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=timi1.me comment="ros-rules-auto"
@@ -25352,6 +25353,8 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tvun
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw-blog.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw-npo.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw01.org comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw1.ru comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw1.su comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=tw985.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twaitter.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twapperkeeper.com comment="ros-rules-auto"
@@ -25362,6 +25365,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twbb
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twbbs.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twbbs.tw comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twblogger.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twc1.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twca.com.tw comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twcomix.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=twcstorage.ru comment="ros-rules-auto"
@@ -25674,6 +25678,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=uncy
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=underhentai.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=underlords.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=underwoodammo.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=undetectable.ai comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=unext-info.jp comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=unext.co.jp comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=unext.jp comment="ros-rules-auto"
@@ -27132,6 +27137,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=webs
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=website.new comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=websitepulse.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=websnapr.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=webtm.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=webtoons.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=webtoonscorp.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=webtype.com comment="ros-rules-auto"
@@ -28750,6 +28756,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=yout
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtrannytube.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtu.be comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtube comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtube-3rd-party.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtube-nocookie.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtube.ae comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=youtube.al comment="ros-rules-auto"
