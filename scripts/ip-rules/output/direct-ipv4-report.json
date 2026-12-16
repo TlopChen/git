@@ -7,12 +7,12 @@
     "53850": {
       "aggregated_ipv4_prefixes": 24,
       "asn": 53850,
-      "fetched_at": 1797404824,
+      "fetched_at": 1797459348,
       "observed_ipv4_prefixes": 93,
       "observed_ipv6_prefixes": 5,
-      "sha256": "910cd0e2b0e6981f8e2a6e441f9657211053422e94d4039032abe975f2e62bbe",
-      "snapshot_time": "2026-12-16T00:00:00",
-      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797318421&min_peers_seeing=1"
+      "sha256": "6ca6b424c4bd80a71a90e8a23b5c24d5091c18ba20f818dd01fb8eae3dad2996",
+      "snapshot_time": "2026-12-16T16:00:00",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797372948&min_peers_seeing=1"
     }
   },
   "direct_nocm_prefixes": 6631,
@@ -39,12 +39,12 @@
       "addresses": 348863852,
       "prefixes": 5572,
       "sha256": "ab27e1af86d4af9b9d8a59549a55265c67772de33ee7ea05c2b6ad437652751c",
-      "unique_addresses": 66921140
+      "unique_addresses": 66922164
     },
     "misaka-cn": {
-      "addresses": 282334720,
-      "prefixes": 3850,
-      "sha256": "4fec73d1ffbd21dc4fcd8fb8dd5a753403f1e718c7a5477015d711b975369ab0",
+      "addresses": 282333696,
+      "prefixes": 3849,
+      "sha256": "db5e9c59bcd3343d65d93e05782939b1ebf5c820c4143ad54ae07503239db529",
       "unique_addresses": 392008
     }
   },
@@ -54,12 +54,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1797404821,
+          "fetched_at": 1797459348,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "8002b57b98a110f3812cf8fe34584542185f74ae56e3380deb29a7a96a87728b",
-          "snapshot_time": "2026-12-16T00:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797318420&min_peers_seeing=1"
+          "sha256": "e577366f3992cc3e8d3b0d06693aa7c4de4676e00cb304ad17ec75b57dec7cc7",
+          "snapshot_time": "2026-12-16T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797372947&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
@@ -132,14 +132,14 @@
       ]
     },
     "cn-unicom": {
-      "addresses": 62360162,
+      "addresses": 62364002,
       "asns": {},
       "ipv6_prefixes_not_imported": 0,
       "legacy_lists": [
         "ROS_CN_UNICOM"
       ],
       "output": "cn-unicom.rsc",
-      "prefixes": 1907,
+      "prefixes": 1899,
       "ros_list": "CU",
       "sources": [
         "metowolf-unicom"

@@ -1,4 +1,4 @@
-#cn-unicom — 1907 条, 2026-12-16 15:07:00 由 ip-rules/gen_direct.py 生成
+#cn-unicom — 1899 条, 2026-12-17 06:15:47 由 ip-rules/gen_direct.py 生成
 # ROS 拉取: /tool fetch url="http://192.168.40.1:18080/ros/cn-unicom.rsc" mode=http
 #         /import file-name=cn-unicom.rsc
 /ip firewall address-list
@@ -1656,15 +1656,7 @@ add list=CU address=211.97.168.0/24
 add list=CU address=211.97.176.0/20
 add list=CU address=211.97.192.0/18
 add list=CU address=211.99.64.0/19
-add list=CU address=211.144.9.0/24
-add list=CU address=211.144.10.0/24
-add list=CU address=211.144.12.0/22
-add list=CU address=211.144.16.0/22
-add list=CU address=211.144.20.0/24
-add list=CU address=211.144.22.0/23
-add list=CU address=211.144.24.0/24
-add list=CU address=211.144.27.0/24
-add list=CU address=211.144.28.0/23
+add list=CU address=211.144.0.0/19
 add list=CU address=211.144.224.0/19
 add list=CU address=211.145.0.0/16
 add list=CU address=211.147.32.0/19

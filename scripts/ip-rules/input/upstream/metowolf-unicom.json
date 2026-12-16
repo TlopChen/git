@@ -1,10 +1,10 @@
 {
-  "commit": "1e03b6219002363a6155859fee64daaa71fd6432",
-  "commit_time": 1797385580,
-  "fetched_at": 1797404799,
+  "commit": "47499630c1be6131e73563be41658a70acc699fa",
+  "commit_time": 1797426051,
+  "fetched_at": 1797459336,
   "path": "data/isp/chinaunicom.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
-  "sha256": "18854bfaa99ee02657a74ea319d0e5d15fbdb0643bf68f8b0d3890119f50dfcb",
-  "url": "https://github.com/metowolf/iplist/blob/1e03b6219002363a6155859fee64daaa71fd6432/data/isp/chinaunicom.txt"
+  "sha256": "66413f3ea671d109dbeb528c33b8e70911d0ce69117530339e561ec2ddedb136",
+  "url": "https://github.com/metowolf/iplist/blob/47499630c1be6131e73563be41658a70acc699fa/data/isp/chinaunicom.txt"
 }
