@@ -1,10 +1,10 @@
 {
-  "commit": "85ef9e5e4050cb6b23f4a650f32a4acb30069d84",
-  "commit_time": 1797458403,
-  "fetched_at": 1797459312,
+  "commit": "ee4911f5a56e3352d92cfed5828dbe5888fb556d",
+  "commit_time": 1797544803,
+  "fetched_at": 1797545711,
   "path": "chnroutes.txt",
   "ref": "master",
   "repo": "misakaio/chnroutes2",
-  "sha256": "db5e9c59bcd3343d65d93e05782939b1ebf5c820c4143ad54ae07503239db529",
-  "url": "https://github.com/misakaio/chnroutes2/blob/85ef9e5e4050cb6b23f4a650f32a4acb30069d84/chnroutes.txt"
+  "sha256": "1d4104ae047defddccf85575f5a6081f9bb1135fa5fd29024ab578efb8e29e56",
+  "url": "https://github.com/misakaio/chnroutes2/blob/ee4911f5a56e3352d92cfed5828dbe5888fb556d/chnroutes.txt"
 }

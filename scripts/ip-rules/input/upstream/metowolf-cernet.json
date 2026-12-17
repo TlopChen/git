@@ -1,10 +1,10 @@
 {
-  "commit": "47499630c1be6131e73563be41658a70acc699fa",
-  "commit_time": 1797426051,
-  "fetched_at": 1797459339,
+  "commit": "5032ecdf374cd26a026e38c458b0f03d9d7f4b2d",
+  "commit_time": 1797519490,
+  "fetched_at": 1797545738,
   "path": "data/isp/cernet.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
   "sha256": "ff894c9d6f051c61169f2b89a7da053653b3e9b30d9940d95c972eb9b27630c0",
-  "url": "https://github.com/metowolf/iplist/blob/47499630c1be6131e73563be41658a70acc699fa/data/isp/cernet.txt"
+  "url": "https://github.com/metowolf/iplist/blob/5032ecdf374cd26a026e38c458b0f03d9d7f4b2d/data/isp/cernet.txt"
 }

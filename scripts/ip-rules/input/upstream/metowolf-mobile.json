@@ -1,10 +1,10 @@
 {
-  "commit": "47499630c1be6131e73563be41658a70acc699fa",
-  "commit_time": 1797426051,
-  "fetched_at": 1797459330,
+  "commit": "5032ecdf374cd26a026e38c458b0f03d9d7f4b2d",
+  "commit_time": 1797519490,
+  "fetched_at": 1797545731,
   "path": "data/isp/chinamobile.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
   "sha256": "cd8b03169e52f6249dc22abecbeb3622cb3e0e0b2bd85a377a41f3bd2a2fdad6",
-  "url": "https://github.com/metowolf/iplist/blob/47499630c1be6131e73563be41658a70acc699fa/data/isp/chinamobile.txt"
+  "url": "https://github.com/metowolf/iplist/blob/5032ecdf374cd26a026e38c458b0f03d9d7f4b2d/data/isp/chinamobile.txt"
 }
