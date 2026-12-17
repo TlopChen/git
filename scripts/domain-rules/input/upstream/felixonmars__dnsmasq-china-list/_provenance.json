@@ -1,9 +1,9 @@
 {
  "accelerated-domains.china.conf": {
   "branch": "master",
-  "bytes": 3948802,
-  "fetched_at": "2026-12-17 06:00:44+0800",
-  "sha256": "ff465956aa52629abce144d93235db4068838ca706f7b45781cf52a1872d47cf",
+  "bytes": 3947422,
+  "fetched_at": "2026-12-18 06:00:44+0800",
+  "sha256": "d0e5d5755e7682be8f74c44dc24ec2a6ca11f1f2734cd98dfd264e3b4152b1fe",
   "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf"
  }
 }

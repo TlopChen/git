@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113202 rules, 2026-12-17 06:00:55
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113202 rules, 2026-12-18 06:00:55
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -4176,7 +4176,6 @@ domain:39h83s.com
 domain:39hd.com
 domain:39health.com
 domain:39jks.com
-domain:39jz.com
 domain:39kan.com
 domain:39meitu.com
 domain:39mob.com
@@ -33372,7 +33371,6 @@ domain:eyili.com
 domain:eyingchuang.com
 domain:eyingyubao.com
 domain:eyiwu.com
-domain:eyiyoxz.xyz
 domain:eyoodns.com
 domain:eyoogo.com
 domain:eyosc.com
@@ -45279,7 +45277,6 @@ domain:heytea.com
 domain:heythings-iot.com
 domain:heytime.com
 domain:heyuanxw.com
-domain:heyuedi.com
 domain:heyun100.com
 domain:heyunnet.com
 domain:heywhale.com
@@ -47089,6 +47086,7 @@ domain:hotent.xyz
 domain:hotgamehl.com
 domain:hotgopark.com
 domain:hotiis.com
+domain:hotjk007.asia
 domain:hotkidclub.com
 domain:hotking.com
 domain:hotlcd.com
@@ -63680,6 +63678,7 @@ domain:lxns.net
 domain:lxny.vip
 domain:lxq7t234u.shop
 domain:lxqrmyy.com
+domain:lxqskj.com
 domain:lxrcsc.com
 domain:lxsales.com
 domain:lxsec.com
@@ -67832,7 +67831,6 @@ domain:mybxg.com
 domain:mycaidan.com
 domain:mycaigou.com
 domain:mycaijing.com
-domain:mycall.click
 domain:mycar58.com
 domain:mycaraok.com
 domain:mycarbar.com
@@ -75882,7 +75880,6 @@ domain:qkeke.com
 domain:qkhg.com
 domain:qking.ink
 domain:qkisp.com
-domain:qkixeld.xyz
 domain:qkkj88.com
 domain:qkkjd.com
 domain:qkl234.com
@@ -81549,6 +81546,7 @@ domain:shcljoy.com
 domain:shclkj.com
 domain:shcmer.com
 domain:shcmhr.com
+domain:shcmnet.com
 domain:shcngz.com
 domain:shcsinfo.com
 domain:shcstheatre.com
@@ -85489,6 +85487,7 @@ domain:statickksmg.com
 domain:staticmeow.com
 domain:statics.cc
 domain:staticsdd.com
+domain:staticsim.com
 domain:staticsoe.com
 domain:staticsoem.com
 domain:staticswin.com
@@ -92650,6 +92649,7 @@ domain:ukve4smo9gapv.com
 domain:ukvisacenterd.com
 domain:ulab360.com
 domain:ulamps.com
+domain:ulanzistudio.com
 domain:ulanzou.com
 domain:ulapia.com
 domain:ule.com
@@ -96273,7 +96273,6 @@ domain:wfshiliyy.com
 domain:wfswjt.com
 domain:wfsydzxyy.com
 domain:wfsyzx.net
-domain:wftihvn.xyz
 domain:wfuyu.com
 domain:wfwzg.xyz
 domain:wfy.pub
@@ -97695,6 +97694,7 @@ domain:wozhuan.com
 domain:wp-china-yes.net
 domain:wp-hz.com
 domain:wpan123.com
+domain:wpassets-gamma.com
 domain:wpbattery.com
 domain:wpcio.com
 domain:wpcsh.com
