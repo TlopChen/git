@@ -7,12 +7,12 @@
     "53850": {
       "aggregated_ipv4_prefixes": 24,
       "asn": 53850,
-      "fetched_at": 1797545748,
+      "fetched_at": 1797632151,
       "observed_ipv4_prefixes": 93,
       "observed_ipv6_prefixes": 5,
-      "sha256": "520638f99b53b18c22ac697bed16b2645e25fefcfe9f3217855fb43d6d5cde5c",
-      "snapshot_time": "2026-12-17T16:00:00",
-      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797459347&min_peers_seeing=1"
+      "sha256": "ea39067d06159c58e84238d5c98e7918e999d08a6acb915b204b0524f11d3096",
+      "snapshot_time": "2026-12-18T16:00:00",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797545751&min_peers_seeing=1"
     }
   },
   "direct_nocm_prefixes": 6632,
@@ -39,12 +39,12 @@
       "addresses": 348863852,
       "prefixes": 5572,
       "sha256": "ab27e1af86d4af9b9d8a59549a55265c67772de33ee7ea05c2b6ad437652751c",
-      "unique_addresses": 67057332
+      "unique_addresses": 67053748
     },
     "misaka-cn": {
-      "addresses": 282198784,
-      "prefixes": 3848,
-      "sha256": "1d4104ae047defddccf85575f5a6081f9bb1135fa5fd29024ab578efb8e29e56",
+      "addresses": 282202368,
+      "prefixes": 3850,
+      "sha256": "b52fc837e9b6242c31b59f19e2821756612ad8365d4132d2d65fcb3ebe021c11",
       "unique_addresses": 392264
     }
   },
@@ -54,12 +54,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1797545747,
+          "fetched_at": 1797632151,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "f42f029c9a25e915f3181b84baa3516cf741d61f6b049cd36f7944e03cc17216",
-          "snapshot_time": "2026-12-17T16:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797459346&min_peers_seeing=1"
+          "sha256": "f9f98b44fc6f4a0815698b65fd096eaf4182a5dc6d380e0afab9f4338f8a785c",
+          "snapshot_time": "2026-12-18T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797545749&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
