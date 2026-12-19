@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29297 rules, generated 2026-12-19 14:02:11
+# proxy-domain OxiDNS domain_set, 29298 rules, generated 2026-12-20 06:00:38
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -14220,6 +14220,7 @@ domain:itmedia.co.jp
 domain:itnel.com
 domain:itools.info
 domain:itripto.com
+domain:itsacg.com
 domain:itsaol.com
 domain:itsbetterwhenyouwinit.com
 domain:itsfuck.com

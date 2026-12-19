@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29286, 2026-12-19 14:02:11
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29287, 2026-12-20 06:00:38
 000webhost.com
 01.org
 02weqj32.com
@@ -14220,6 +14220,7 @@ itmedia.co.jp
 itnel.com
 itools.info
 itripto.com
+itsacg.com
 itsaol.com
 itsbetterwhenyouwinit.com
 itsfuck.com

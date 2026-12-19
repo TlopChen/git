@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 29031 条, 2026-12-19 14:02:11 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 29032 条, 2026-12-20 06:00:38 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -14296,6 +14296,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itme
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itnel.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itools.info comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itripto.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itsacg.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itsaol.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itsbetterwhenyouwinit.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=itsfuck.com comment="ros-rules-auto"
