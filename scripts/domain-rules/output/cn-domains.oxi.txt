@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113206 rules, 2026-12-19 06:01:00
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113207 rules, 2026-12-19 14:02:11
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -60334,6 +60334,7 @@ domain:lashou.com
 domain:lasji.net
 domain:lasmasas.com
 domain:last2win.com
+domain:lastcountry.social
 domain:lastdream.net
 domain:lastline.tech
 domain:lategege.com
