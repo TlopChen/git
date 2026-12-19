@@ -43,3 +43,4 @@ domain:schwab.com.cn
 domain:girigirilove.com
 domain:girigirilove.net
 domain:linuxdo.org
+domain:lastcountry.social
