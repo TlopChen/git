@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 29032 条, 2026-12-20 06:00:38 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 29045 条, 2026-12-21 06:00:36 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -4881,6 +4881,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=boke
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=boldgrid.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bolehvpn.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bollywoodlife.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bolt.new comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=boltdns.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bonbonme.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bondagecomixxx.net comment="ros-rules-auto"
@@ -11631,6 +11632,8 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=gopi
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=gopivotal.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goporngate.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goproxing.net comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goq.co.jp comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goqsystem.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goragay.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=gordonmoore.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=goreforum.com comment="ros-rules-auto"
@@ -15837,6 +15840,9 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lots
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lotuslight.org.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lotuslight.org.tw comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=louisvuitton.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lovable.app comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lovable.dev comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lovableproject.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=lovart.ai comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=love-sextoys.co.uk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=love4porn.com comment="ros-rules-auto"
@@ -22619,6 +22625,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=sgzh
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=sh-xuxingda.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=sh83.xyz comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=shadbase.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=shadcn.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=shadeyouvpn.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=shadow.ma comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=shadowcomplex.com comment="ros-rules-auto"
@@ -25362,6 +25369,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turb
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turbogvideos.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turbohide.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turbopages.org comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turborepo.dev comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turborepo.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turbotax.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=turkeyblocks.org comment="ros-rules-auto"
@@ -25932,6 +25940,9 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v.gd
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v.ps comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v.recipes comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v.roucdn comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v0.app comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v0.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v0.dev comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v2.help comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v2ex.co comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=v2ex.com comment="ros-rules-auto"
@@ -26114,7 +26125,9 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vepo
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vepornhd.club comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=veporno.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-dns.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-insights.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-status.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-storage.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.app comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.blog comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.com comment="ros-rules-auto"

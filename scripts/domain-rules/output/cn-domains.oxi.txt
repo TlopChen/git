@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113207 rules, 2026-12-20 06:00:53
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113210 rules, 2026-12-21 06:00:53
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -15783,6 +15783,7 @@ domain:bingfan.com
 domain:bingganqy.com
 domain:binggo.com
 domain:binghelengmei.com
+domain:bingimg.xyz
 domain:bingjo.com
 domain:binglai.net
 domain:binglanggu.com
@@ -28125,6 +28126,7 @@ domain:deb1c7bad11031.beer
 domain:debaochina.com
 domain:deben.me
 domain:debian-cdn.org
+domain:debug.group
 domain:debug.moe
 domain:debugdump.com
 domain:debugo.com
@@ -31677,6 +31679,7 @@ domain:echippqc.com
 domain:echo-isoftstone.com
 domain:echo188.com
 domain:echoing.tech
+domain:echooai.com
 domain:echoteen.com
 domain:echovelle.com
 domain:echu-cable.com
@@ -32075,7 +32078,6 @@ domain:ego-robotics.com
 domain:egoint.com
 domain:egongzheng.com
 domain:egonlin.com
-domain:egooad.com
 domain:egood995.com
 domain:egoonet.com
 domain:egotops.com
@@ -34005,6 +34007,7 @@ domain:fayiyi.com
 domain:fayufaguo.com
 domain:fazhi12368.com
 domain:fazhijx.com
+domain:fazhipro.com
 domain:fazz.fun
 domain:fb32dc52302e6b9b.com
 domain:fb46cd5483f029aa.com
@@ -35057,6 +35060,7 @@ domain:flaredup.com
 domain:flash8.net
 domain:flash8f.com
 domain:flashcat.cloud
+domain:flashduty.com
 domain:flashgame163.com
 domain:flashgene.com
 domain:flashkrypton.com
@@ -38971,7 +38975,6 @@ domain:gocdn.cc
 domain:gocea.net
 domain:goclee.com
 domain:gocn.vip
-domain:gocye.com
 domain:godaily.org
 domain:godasai.com
 domain:godbiao.com
@@ -47142,6 +47145,7 @@ domain:houqigo.com
 domain:houqinbao.com
 domain:houqun.net
 domain:houquner.com
+domain:hourenlx.com
 domain:hourui-arch.net
 domain:house086.com
 domain:house178.com
@@ -75326,6 +75330,7 @@ domain:qijianzs.com
 domain:qijiapay.com
 domain:qijiayoudao.net
 domain:qijilvxing.com
+domain:qijing.net
 domain:qijishow.com
 domain:qijishu.com
 domain:qijiyun.vip
@@ -76071,7 +76076,6 @@ domain:qq163.net
 domain:qq190.com
 domain:qq190.net
 domain:qq260.com
-domain:qq2tdd0xx.com
 domain:qq3366.net
 domain:qq3xkm64kavh.com
 domain:qq499.com
@@ -96783,7 +96787,6 @@ domain:wietone.com
 domain:wifenxiao.com
 domain:wifi.com
 domain:wifi188.com
-domain:wifi33.com
 domain:wifi6667.com
 domain:wifi8.com
 domain:wifiapi.net
@@ -99157,6 +99160,7 @@ domain:xcxvs.com
 domain:xcxwo.com
 domain:xcxymw.com
 domain:xcxzww.com
+domain:xcyaigc.com
 domain:xcyg.net
 domain:xcz.im
 domain:xczhmzb.com
@@ -107757,7 +107761,6 @@ domain:yxttzb.com
 domain:yxtvg.com
 domain:yxuankeji.com
 domain:yxun.net
-domain:yxwg21lyyn.com
 domain:yxwh5.com
 domain:yxwic.com
 domain:yxwsgame.com
