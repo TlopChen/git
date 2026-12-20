@@ -1,9 +1,9 @@
 {
   "asn": 51894,
-  "fetched_at": 1797718547,
+  "fetched_at": 1797804946,
   "observed_ipv4_prefixes": 2,
   "observed_ipv6_prefixes": 1,
-  "sha256": "b51ba880b7fd31456bd3e9e88500c62fb449fc20f44ff64a3188abb5aa1c4d65",
-  "snapshot_time": "2026-12-19T16:00:00",
-  "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797632146&min_peers_seeing=1"
+  "sha256": "9e5a9e7de4c71549357fc725fa9939c5c1d0f4beefabecb8e423b6e6848a9247",
+  "snapshot_time": "2026-12-20T16:00:00",
+  "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797718544&min_peers_seeing=1"
 }
