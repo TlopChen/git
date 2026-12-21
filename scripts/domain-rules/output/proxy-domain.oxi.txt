@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29311 rules, generated 2026-12-21 06:00:36
+# proxy-domain OxiDNS domain_set, 29341 rules, generated 2026-12-22 06:00:37
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -2416,6 +2416,7 @@ domain:arabysexy.mobi
 domain:aragon.network
 domain:aranzadi.es
 domain:arcadewank.com
+domain:arcane.com
 domain:arcgis.com
 domain:arcgisonline.com
 domain:architectural-cadcam.com
@@ -3131,6 +3132,7 @@ domain:bandag.cc
 domain:bandag.com
 domain:bandcamp.com
 domain:bandisoft.com
+domain:bandletale.com
 domain:bandpage.com
 domain:bandwagonhost.com
 domain:bang-dream.com
@@ -3293,7 +3295,9 @@ domain:bdsmvideos.net
 domain:beaconevents.com
 domain:bearteach.com
 domain:beascoremodel.com
+domain:beastgames.com
 domain:beastiegals.com
+domain:beastphilanthropy.org
 domain:beastysexlinks.com
 domain:beastythumbs.com
 domain:beatbd.com
@@ -6400,6 +6404,7 @@ domain:comparitech.com
 domain:compass-system.com
 domain:compass-systems.com
 domain:compass.is
+domain:competetft.com
 domain:compileheart.com
 domain:componentkit.org
 domain:compose-spec.io
@@ -8548,6 +8553,7 @@ domain:embr.in
 domain:embs.org
 domain:emc.com
 domain:emcs.org
+domain:emea-competitiveops.com
 domain:emerald.com
 domain:emergingsolutions.com
 domain:emilylau.org.hk
@@ -9537,6 +9543,7 @@ domain:feacbook.com
 domain:feacbooke.com
 domain:feacebook.com
 domain:feanonlinear.com
+domain:feastables.com
 domain:featurecam.com
 domain:featuregates.org
 domain:fecbbok.com
@@ -12246,6 +12253,7 @@ domain:hexatronik.com
 domain:hexdocs.pm
 domain:hexieshe.com
 domain:hexieshe.xyz
+domain:hextechmayhem.com
 domain:hexxeh.net
 domain:hey.boo
 domain:heydoga.com
@@ -15125,6 +15133,7 @@ domain:kktix.com
 domain:kktv.com.tw
 domain:kktv.me
 domain:klik.me
+domain:kling.ai
 domain:klip.me
 domain:kmdhyy.com
 domain:kmeleonbrowser.org
@@ -15849,6 +15858,7 @@ domain:luke54.com
 domain:luke54.org
 domain:luluku.pw
 domain:lululu.one
+domain:lunchly.com
 domain:lunchwithpype.com
 domain:luoli.info
 domain:luotihg-tv.buzz
@@ -17514,6 +17524,9 @@ domain:mr-tireman.jp
 domain:mradx.net
 domain:mray.club
 domain:mrbdsm.com
+domain:mrbeast.store
+domain:mrbeastburger.com
+domain:mrbeastjobs.com
 domain:mrbonus.com
 domain:mrchewsasianbeaver.com
 domain:mrcong.com
@@ -20230,6 +20243,8 @@ domain:playpcesor.com
 domain:playporngame.com
 domain:playporngames.com
 domain:playpornogames.com
+domain:playriftbound.com
+domain:playruneterra.com
 domain:plays.com.tw
 domain:playsexgames.xxx
 domain:playsexygame.com
@@ -21384,6 +21399,7 @@ domain:rcinet.ca
 domain:rcl07.xyz
 domain:rclon.com
 domain:rd.com
+domain:rdatasrv.net
 domain:rdb.ru
 domain:rdrom.ru
 domain:rds-yes.buzz
@@ -21646,6 +21662,7 @@ domain:rfaweb.org
 domain:rferl.org
 domain:rfi.fr
 domain:rfi.my
+domain:rgmerch.io
 domain:rgpub.io
 domain:rhodeislandbmw.com
 domain:rhyw.me
@@ -21664,19 +21681,25 @@ domain:rimg.com.tw
 domain:ring.gr.jp
 domain:rinvdh7.xyz
 domain:riot-games.com
+domain:riot-store.co.kr
 domain:riot.com
 domain:riot.im
 domain:riot.net
+domain:riotcdn.com
 domain:riotcdn.net
+domain:riotesports.com
+domain:riotesportsdata.com
 domain:riotforgegames.com
 domain:riotgames.co.kr
 domain:riotgames.com
 domain:riotgames.info
+domain:riotgames.io
 domain:riotgames.jp
 domain:riotgames.net
 domain:riotgames.tv
 domain:riotpin.com
 domain:riotpoints.com
+domain:riotsports.com
 domain:ripe.net
 domain:ripple.com
 domain:riseup.net
@@ -23204,6 +23227,7 @@ domain:sonatype.org
 domain:sonematic.net
 domain:sonemic.com
 domain:songjianjun.com
+domain:songofnunu.com
 domain:sonicbbs.cc
 domain:sonidodelaesperanza.org
 domain:sonorousporn.com
@@ -24260,6 +24284,7 @@ domain:teacherfucksteens.com
 domain:teachmyass.com
 domain:teachparentstech.org
 domain:teamamericany.com
+domain:teamfighttactics.com
 domain:teamneedforspeed.com
 domain:teamskeet.com
 domain:teamspeak-services.com
@@ -24360,6 +24385,7 @@ domain:telex.cc
 domain:tellapart.com
 domain:tellme.pw
 domain:tellmewhygame.com
+domain:tellstones.com
 domain:temetube.xyz
 domain:temp-mail.org
 domain:templatemonster.com
@@ -24531,6 +24557,7 @@ domain:thelancet.com
 domain:theleakbay.com
 domain:thelegendarystarfy.com
 domain:thelittleslush.com
+domain:themageseeker.com
 domain:theman.in
 domain:themarvelexperiencetour.com
 domain:themathsfactor.com
@@ -24538,6 +24565,7 @@ domain:themeforest.net
 domain:themercury.com.au
 domain:themessengeradelaide.com.au
 domain:themilfmovies.com
+domain:themostdangerousgames.com
 domain:themoviedb.org
 domain:thenationalpulse.com
 domain:thenewgirlspooping.com
@@ -25950,6 +25978,7 @@ domain:vagrantcloud.com
 domain:vagrantup.com
 domain:valeursactuelles.com
 domain:valor.com.br
+domain:valorantesports.com
 domain:valoreconomico.com.br
 domain:valorinveste.com
 domain:valorinveste.com.br
@@ -27438,6 +27467,7 @@ domain:wildeberies.ru
 domain:wildeberris.ru
 domain:wildfanny.com
 domain:wildfreevideos.com
+domain:wildriftesports.com
 domain:wildxxxhardcore.com
 domain:wiley.com
 domain:wiliberes.ru
