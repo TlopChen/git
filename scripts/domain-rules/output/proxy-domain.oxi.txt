@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29341 rules, generated 2026-12-22 06:00:37
+# proxy-domain OxiDNS domain_set, 29342 rules, generated 2026-12-23 06:00:37
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -26692,6 +26692,7 @@ domain:vodafoneziggo.nl
 domain:voicettank.org
 domain:vokevr.com
 domain:vol.moe
+domain:volna.top
 domain:volvo
 domain:volvo-truck.nl
 domain:volvo.ca

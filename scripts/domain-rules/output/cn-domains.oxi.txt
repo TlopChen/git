@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113210 rules, 2026-12-22 06:00:52
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113212 rules, 2026-12-23 06:00:56
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -5528,7 +5528,6 @@ domain:51yanwang.com
 domain:51yes.com
 domain:51yey.com
 domain:51yhdai.com
-domain:51yhzp.com
 domain:51yidun.com
 domain:51yilu.com
 domain:51yip.com
@@ -10986,6 +10985,7 @@ domain:aixuedai.com
 domain:aixuejun.com
 domain:aixuekku.com
 domain:aixuetang.com
+domain:aixuex8.com
 domain:aixuexi.com
 domain:aixyy.com
 domain:aixzu.com
@@ -32564,6 +32564,7 @@ domain:enrz.com
 domain:ens4.com
 domain:enshide.com
 domain:enshijob.com
+domain:enshiparking.com
 domain:ensignworld.com
 domain:enstylement.com
 domain:ent001.com
@@ -45350,6 +45351,7 @@ domain:hfhs8x.info
 domain:hfhuamei.com
 domain:hfi-health.com
 domain:hfish.net
+domain:hfjiyuan.com
 domain:hfjnxh.com
 domain:hfjscn.com
 domain:hfjsj.com
@@ -60353,6 +60355,7 @@ domain:lattebank.com
 domain:lattecake.com
 domain:lattefinance.com
 domain:lattice.vip
+domain:lattoflex-cn.com
 domain:laungee.com
 domain:laupqc.com
 domain:laurelfilms.com
@@ -63836,7 +63839,6 @@ domain:lylhkq.com
 domain:lylme.com
 domain:lylxjxc.com
 domain:lymarathon.com
-domain:lymxj.com
 domain:lymy1684.com
 domain:lyngrhec.sbs
 domain:lynjoy.com
@@ -65080,6 +65082,7 @@ domain:mcyz.com
 domain:mczhihui.com
 domain:mczsok.com
 domain:mczwlt.net
+domain:mczytech.com
 domain:mczyz.com
 domain:mczz.net
 domain:md5ma.com
@@ -99115,7 +99118,6 @@ domain:xckpjs.com
 domain:xckssw.com
 domain:xckszx.com
 domain:xclawyers.org
-domain:xclient.info
 domain:xcloudbase.com
 domain:xcmad.com
 domain:xcmg-dkrob.com
