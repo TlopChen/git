@@ -1,10 +1,10 @@
 {
-  "commit": "5032ecdf374cd26a026e38c458b0f03d9d7f4b2d",
-  "commit_time": 1797519490,
-  "fetched_at": 1797891329,
+  "commit": "ea18f245e90223bb9ca4421fecd48ad74c43af0c",
+  "commit_time": 1797915532,
+  "fetched_at": 1797977727,
   "path": "data/isp/chinatelecom.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
   "sha256": "ad4defbf1d5c11dd4858e3ae4a0c7faaf1e3ce2ed64fb2014a955aed29bb32fa",
-  "url": "https://github.com/metowolf/iplist/blob/5032ecdf374cd26a026e38c458b0f03d9d7f4b2d/data/isp/chinatelecom.txt"
+  "url": "https://github.com/metowolf/iplist/blob/ea18f245e90223bb9ca4421fecd48ad74c43af0c/data/isp/chinatelecom.txt"
 }

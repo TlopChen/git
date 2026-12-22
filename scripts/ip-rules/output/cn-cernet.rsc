@@ -1,4 +1,4 @@
-#cn-cernet — 397 条, 2026-12-22 06:15:48 由 ip-rules/gen_direct.py 生成
+#cn-cernet — 397 条, 2026-12-23 06:15:44 由 ip-rules/gen_direct.py 生成
 # ROS 拉取: /tool fetch url="http://192.168.40.1:18080/ros/cn-cernet.rsc" mode=http
 #         /import file-name=cn-cernet.rsc
 /ip firewall address-list
