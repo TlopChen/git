@@ -1,23 +1,23 @@
 {
-  "cn_effective_prefixes": 5288,
-  "cn_union_prefixes": 5288,
-  "direct_addresses": 349326516,
-  "direct_addresses_outside_ct_cm": 197208972,
+  "cn_effective_prefixes": 5289,
+  "cn_union_prefixes": 5289,
+  "direct_addresses": 349326772,
+  "direct_addresses_outside_ct_cm": 197209228,
   "direct_asns": {
     "53850": {
       "aggregated_ipv4_prefixes": 24,
       "asn": 53850,
-      "fetched_at": 1798064150,
+      "fetched_at": 1798150550,
       "observed_ipv4_prefixes": 93,
       "observed_ipv6_prefixes": 5,
-      "sha256": "98c523bfaa7f48ab948f3886e8f1831233aeaaa6ee1999e310706f40a7191e6b",
-      "snapshot_time": "2026-12-23T16:00:00",
-      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797977747&min_peers_seeing=1"
+      "sha256": "d9ce355cc32cc4528f74f2045be6990de68765357580bfd5436d033f019b0c36",
+      "snapshot_time": "2026-12-24T16:00:00",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1798064149&min_peers_seeing=1"
     }
   },
-  "direct_nocm_prefixes": 6639,
-  "direct_noct_prefixes": 5865,
-  "direct_prefixes": 5327,
+  "direct_nocm_prefixes": 6640,
+  "direct_noct_prefixes": 5866,
+  "direct_prefixes": 5328,
   "excluded_prefixes": 22,
   "existing_ct_cm_unique_prefixes": 4573,
   "extra_outside_cn_prefixes": 39,
@@ -36,16 +36,16 @@
   ],
   "sources": {
     "metowolf-cn": {
-      "addresses": 348863852,
-      "prefixes": 5572,
-      "sha256": "ab27e1af86d4af9b9d8a59549a55265c67772de33ee7ea05c2b6ad437652751c",
-      "unique_addresses": 67052468
+      "addresses": 348863865,
+      "prefixes": 5575,
+      "sha256": "7f2de2790653ed1713393b1eb9312de3b89391c4c5d7b4368fb4bf0a12eccb5a",
+      "unique_addresses": 66989236
     },
     "misaka-cn": {
-      "addresses": 282206208,
-      "prefixes": 3860,
-      "sha256": "a01cdaa114635165bf5c1db942369b7779faf86ca83091b1f78cad2b5f67c9a1",
-      "unique_addresses": 394824
+      "addresses": 282269696,
+      "prefixes": 3856,
+      "sha256": "f24271eee735838f04ab4c0ad7e4be5b202faeea622d64e2267d0e94721b5af6",
+      "unique_addresses": 395067
     }
   },
   "tables": {
@@ -54,12 +54,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1798064147,
+          "fetched_at": 1798150549,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "cc68aa0a704d5ec92f1fa006bc1eb4d641f41ea033e518e2b97b5f517425208e",
-          "snapshot_time": "2026-12-23T16:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1797977746&min_peers_seeing=1"
+          "sha256": "dc47260bd7d09881265673be4971ad31fb39b03b8dec9fbfcc891ee4779356e8",
+          "snapshot_time": "2026-12-24T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1798064148&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
@@ -146,7 +146,7 @@
       ]
     }
   },
-  "upstream_addresses": 349258676,
-  "upstream_prefixes": 5288,
+  "upstream_addresses": 349258932,
+  "upstream_prefixes": 5289,
   "warnings": []
 }

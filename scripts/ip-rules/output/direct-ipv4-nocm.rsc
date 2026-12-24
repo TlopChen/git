@@ -1,7 +1,7 @@
 # IPv4 direct IP set; see scripts/ip-rules/README.md for source attribution.
 # Does not configure routes/BGP. Import must be serialized.
 {
-:local generation "ip-rules-auto:b925500d7c6e6985";
+:local generation "ip-rules-auto:951d6bea7d9e2a4e";
 :local prefixes {
 "1.0.1.0/24";
 "1.0.2.0/23";
@@ -3795,6 +3795,7 @@
 "134.175.0.0/16";
 "137.59.59.0/24";
 "137.59.88.0/22";
+"138.113.17.0/24";
 "138.113.30.0/24";
 "138.113.40.0/24";
 "138.113.59.0/24";
@@ -6662,5 +6663,5 @@
 };
 # This line is reached only after every desired entry was processed.
 /ip firewall address-list remove [find where list="DIRECT_IP_NOCM" and dynamic=no and comment~"^(ip-rules|direct-ip)-auto:" and comment!=$generation];
-:log info "DIRECT_IP synced: 6639 IPv4 prefixes";
+:log info "DIRECT_IP synced: 6640 IPv4 prefixes";
 }

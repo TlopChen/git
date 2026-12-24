@@ -1,9 +1,9 @@
 {
   "asn": 53850,
-  "fetched_at": 1798064150,
+  "fetched_at": 1798150550,
   "observed_ipv4_prefixes": 93,
   "observed_ipv6_prefixes": 5,
-  "sha256": "98c523bfaa7f48ab948f3886e8f1831233aeaaa6ee1999e310706f40a7191e6b",
-  "snapshot_time": "2026-12-23T16:00:00",
-  "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1797977747&min_peers_seeing=1"
+  "sha256": "d9ce355cc32cc4528f74f2045be6990de68765357580bfd5436d033f019b0c36",
+  "snapshot_time": "2026-12-24T16:00:00",
+  "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS53850&starttime=1798064149&min_peers_seeing=1"
 }
