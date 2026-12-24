@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113212 rules, 2026-12-24 06:00:47
+# cn-domains OxiDNS domain_set from 4 sources (dnsmasq-china-list + ChinaMax + China + ChinaDomain), 113217 rules, 2026-12-25 06:00:51
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -8809,6 +8809,7 @@ domain:95081.com
 domain:950901.com
 domain:95095.com
 domain:950c6df3c6ee90b1.com
+domain:950k835945.cc
 domain:95105105.com
 domain:95105369.com
 domain:95105555.com
@@ -9453,7 +9454,6 @@ domain:a5xiazai.com
 domain:a61cee76f4df41b1.com
 domain:a6562752811032.beer
 domain:a6api.com
-domain:a6api.vip
 domain:a6h8.com
 domain:a700in.ren
 domain:a74be6c3e1021.beer
@@ -43630,6 +43630,7 @@ domain:haoappa.com
 domain:haoayi.xyz
 domain:haobangni.com
 domain:haobangscm.com
+domain:haobird.site
 domain:haobtc.com
 domain:haocai.com
 domain:haocaiqi.net
@@ -61047,7 +61048,6 @@ domain:letvstore.com
 domain:letwind.com
 domain:letwx.com
 domain:leuok.com
-domain:leux.net
 domain:levc.com
 domain:levcauto.com
 domain:levect.com
@@ -88769,6 +88769,7 @@ domain:tegongji.com
 domain:tegoushe.com
 domain:tegvzpvz.com
 domain:tehang.com
+domain:tehd2r.com
 domain:tehlin-bj.com
 domain:tehub.com
 domain:tehuituan.com
@@ -104876,6 +104877,7 @@ domain:yinuochina.com
 domain:yinuoedu.net
 domain:yinuofuli.com
 domain:yinuotech.com
+domain:yinxhu.com
 domain:yinxiang.com
 domain:yinxiangart.com
 domain:yinxianggame.com
@@ -104930,6 +104932,7 @@ domain:yiq.com
 domain:yiqi.com
 domain:yiqi35.com
 domain:yiqi4.com
+domain:yiqiaigc.com
 domain:yiqianbao.com
 domain:yiqianbao.net
 domain:yiqianlian.com
@@ -108612,6 +108615,7 @@ domain:zemismart.com
 domain:zen-est.com
 domain:zencheer.com
 domain:zengenti.com
+domain:zengjt.com
 domain:zengjunpeng.com
 domain:zengjunyin.com
 domain:zenglong3d.com
@@ -111334,6 +111338,7 @@ domain:zjxhxny.com
 domain:zjxindongyang.com
 domain:zjxindu.com
 domain:zjxinghe.com
+domain:zjxingyun.xin
 domain:zjxinyun.com
 domain:zjxjrc.com
 domain:zjxlmb.com

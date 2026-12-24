@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29331, 2026-12-24 06:00:32
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29331, 2026-12-25 06:00:32
 000webhost.com
 01.org
 02weqj32.com
