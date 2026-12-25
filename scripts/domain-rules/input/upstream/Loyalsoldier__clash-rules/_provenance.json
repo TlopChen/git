@@ -9,15 +9,15 @@
  "gfw.txt": {
   "branch": "release",
   "bytes": 96355,
-  "fetched_at": "2026-12-25 06:00:09+0800",
+  "fetched_at": "2026-12-26 06:00:09+0800",
   "sha256": "33f81d050a1d76f61ccdd36b59d1444e9d47250560f9ec6993af4b024816e170",
   "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt"
  },
  "proxy.txt": {
   "branch": "release",
-  "bytes": 606151,
-  "fetched_at": "2026-12-25 06:00:31+0800",
-  "sha256": "002e0c02d35a11bf14ea8048c26ef5e9374e3852ce05cfd5a380dd1bdf9b7859",
+  "bytes": 606281,
+  "fetched_at": "2026-12-26 06:00:34+0800",
+  "sha256": "28ee73f280770201994ea54a49dbaf8807f1fb98a2ed8c71fb0e2afe2bc458c5",
   "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
  },
  "telegramcidr.txt": {

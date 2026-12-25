@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 29076 条, 2026-12-25 06:00:32 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 29081 条, 2026-12-26 06:00:35 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -4132,6 +4132,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bina
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binance.vision comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binanceapi.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binancecnt.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binancefuture.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binanceru.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binancezh.be comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=binancezh.biz comment="ros-rules-auto"
@@ -7315,6 +7316,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=dell
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=delltechnologies.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=delltechnologiescapital.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=delltechnologiesworld.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=delta-dubbing.online comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=deltacredit.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=deluxe.com.hk comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=delvenetworks.com comment="ros-rules-auto"
@@ -21558,6 +21560,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redd
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redditspace.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redditstatic.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redditstatus.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=reddituploads.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redfaptube.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redgifs.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=redhat.com comment="ros-rules-auto"
@@ -26153,6 +26156,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=veoh
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=veporn.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vepornhd.club comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=veporno.net comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-analytics.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-dns.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-insights.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel-status.com comment="ros-rules-auto"
@@ -26162,6 +26166,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=verc
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.dev comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.events comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.link comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.live comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.pub comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=vercel.sh comment="ros-rules-auto"

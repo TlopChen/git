@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29331, 2026-12-25 06:00:32
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29336, 2026-12-26 06:00:35
 000webhost.com
 01.org
 02weqj32.com
@@ -3875,6 +3875,7 @@ binance.us
 binance.vision
 binanceapi.com
 binancecnt.com
+binancefuture.com
 binanceru.net
 binancezh.be
 binancezh.biz
@@ -7191,6 +7192,7 @@ delltechcenter.com
 delltechnologies.com
 delltechnologiescapital.com
 delltechnologiesworld.com
+delta-dubbing.online
 deltacredit.ru
 deluxe.com.hk
 delvenetworks.com
@@ -21524,6 +21526,7 @@ redditmedia.com
 redditspace.com
 redditstatic.com
 redditstatus.com
+reddituploads.com
 redfaptube.com
 redgifs.com
 redhat.com
@@ -26138,6 +26141,7 @@ veoh.com
 veporn.com
 vepornhd.club
 veporno.net
+vercel-analytics.com
 vercel-dns.com
 vercel-insights.com
 vercel-status.com
@@ -26147,6 +26151,7 @@ vercel.blog
 vercel.com
 vercel.dev
 vercel.events
+vercel.link
 vercel.live
 vercel.pub
 vercel.sh
