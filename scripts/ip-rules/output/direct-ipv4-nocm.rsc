@@ -1,7 +1,7 @@
 # IPv4 direct IP set; see scripts/ip-rules/README.md for source attribution.
 # Does not configure routes/BGP. Import must be serialized.
 {
-:local generation "ip-rules-auto:951d6bea7d9e2a4e";
+:local generation "ip-rules-auto:b28b13b27fe42789";
 :local prefixes {
 "1.0.1.0/24";
 "1.0.2.0/23";
@@ -239,6 +239,7 @@
 "23.239.96.0/19";
 "23.247.128.0/24";
 "23.247.130.0/24";
+"27.0.80.0/21";
 "27.0.128.0/21";
 "27.0.160.0/21";
 "27.0.204.0/22";
@@ -3795,7 +3796,6 @@
 "134.175.0.0/16";
 "137.59.59.0/24";
 "137.59.88.0/22";
-"138.113.17.0/24";
 "138.113.30.0/24";
 "138.113.40.0/24";
 "138.113.59.0/24";
@@ -4015,6 +4015,7 @@
 "160.202.212.0/22";
 "160.202.216.0/21";
 "160.202.224.0/19";
+"160.222.168.0/21";
 "160.238.64.0/22";
 "160.250.14.0/23";
 "160.250.18.0/24";
@@ -4725,6 +4726,7 @@
 "202.65.8.0/23";
 "202.65.96.0/20";
 "202.67.0.0/22";
+"202.68.96.0/21";
 "202.69.4.0/23";
 "202.69.16.0/20";
 "202.70.0.0/19";
@@ -5898,6 +5900,7 @@
 "203.223.19.0/24";
 "203.223.20.0/24";
 "203.223.22.0/23";
+"204.10.96.0/21";
 "204.77.130.0/24";
 "205.198.19.0/24";
 "206.109.70.0/23";
@@ -6663,5 +6666,5 @@
 };
 # This line is reached only after every desired entry was processed.
 /ip firewall address-list remove [find where list="DIRECT_IP_NOCM" and dynamic=no and comment~"^(ip-rules|direct-ip)-auto:" and comment!=$generation];
-:log info "DIRECT_IP synced: 6640 IPv4 prefixes";
+:log info "DIRECT_IP synced: 6643 IPv4 prefixes";
 }

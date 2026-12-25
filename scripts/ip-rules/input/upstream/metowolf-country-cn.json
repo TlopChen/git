@@ -1,10 +1,10 @@
 {
-  "commit": "3f16e4bd0f49f0695d30c1daa40f6580e48883cf",
-  "commit_time": 1798145865,
-  "fetched_at": 1798150528,
+  "commit": "ddf6164b32aeb30c2f960d9f3ebe47687610c98b",
+  "commit_time": 1798212132,
+  "fetched_at": 1798236933,
   "path": "data/country/CN.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
-  "sha256": "9157b9b951f8d968326fbf257c0778fe0ac2d59c762153fb8147e0bb5c1765b3",
-  "url": "https://github.com/metowolf/iplist/blob/3f16e4bd0f49f0695d30c1daa40f6580e48883cf/data/country/CN.txt"
+  "sha256": "e36f7822286b9c02d98ef2eba7b30ea24473d2fdad194f7f201a0c60cf641fb3",
+  "url": "https://github.com/metowolf/iplist/blob/ddf6164b32aeb30c2f960d9f3ebe47687610c98b/data/country/CN.txt"
 }

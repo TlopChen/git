@@ -1,10 +1,10 @@
 {
-  "commit": "3f16e4bd0f49f0695d30c1daa40f6580e48883cf",
-  "commit_time": 1798145865,
-  "fetched_at": 1798150517,
+  "commit": "ddf6164b32aeb30c2f960d9f3ebe47687610c98b",
+  "commit_time": 1798212132,
+  "fetched_at": 1798236919,
   "path": "data/special/china.txt",
   "ref": "master",
   "repo": "metowolf/iplist",
-  "sha256": "7f2de2790653ed1713393b1eb9312de3b89391c4c5d7b4368fb4bf0a12eccb5a",
-  "url": "https://github.com/metowolf/iplist/blob/3f16e4bd0f49f0695d30c1daa40f6580e48883cf/data/special/china.txt"
+  "sha256": "262aacc58e6b08c30afed298e6c0990f1a506fbafc337dc87e54999350869137",
+  "url": "https://github.com/metowolf/iplist/blob/ddf6164b32aeb30c2f960d9f3ebe47687610c98b/data/special/china.txt"
 }
