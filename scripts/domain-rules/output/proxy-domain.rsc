@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 29081 条, 2026-12-26 06:00:35 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 29082 条, 2026-12-27 06:00:38 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -27272,6 +27272,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=welc
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=weldberies.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=weldberres.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=weldberric.ru comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=welib.gl comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wellberes.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wellberies.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wellfuckedwife.com comment="ros-rules-auto"

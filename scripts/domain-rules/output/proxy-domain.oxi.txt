@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 29347 rules, generated 2026-12-26 06:00:35
+# proxy-domain OxiDNS domain_set, 29348 rules, generated 2026-12-27 06:00:38
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -27261,6 +27261,7 @@ domain:welcomix.com
 domain:weldberies.ru
 domain:weldberres.ru
 domain:weldberric.ru
+domain:welib.gl
 domain:wellberes.ru
 domain:wellberies.ru
 domain:wellfuckedwife.com
