@@ -1,4 +1,4 @@
-# proxy-domain suffix-domains (bare domain, covers subdomains) 29337, 2026-12-27 06:00:38
+# proxy-domain suffix-domains (bare domain, covers subdomains) 29373, 2026-12-28 06:00:37
 000webhost.com
 01.org
 02weqj32.com
@@ -1922,6 +1922,7 @@ annas-archive.org
 annas-archive.pk
 annas-archive.se
 annatam.com
+anntw.com
 annualpelvicexam.com
 annualreviews.org
 anobii.com
@@ -2551,6 +2552,7 @@ asianxxxvideos.cc
 asiaone.com
 asiasociety.org
 asiatgp.com
+asiatimes.com
 asiatoday.us
 asjmapihost.cc
 ask.com
@@ -4958,6 +4960,7 @@ bunbunhk.com
 bunny.net
 bunnycdn.com
 bunnylust.com
+bunshun.jp
 burningcamel.com
 burstly.net
 burstlyrewards.com
@@ -5501,6 +5504,7 @@ cdnmail.ru
 cdnmhws.cc
 cdnmhwscc.vip
 cdnpure.com
+cdns.com.tw
 cdnst.net
 cdnuc.vip
 cdnvideo.ru
@@ -5719,9 +5723,11 @@ cherrysave.com
 chess.com
 chesscomfiles.com
 chhongbi.org
+chiangraitimes.com
 chianxv.buzz
 chibabank.co.jp
 chibakogyo-bank.co.jp
+chibanippo.co.jp
 chicagolandbmw.com
 chicagoncmtv.com
 chicksonblackdicks.com
@@ -5858,6 +5864,7 @@ chuangb15.xyz
 chubbypornonly.com
 chubold.com
 chubun.com
+chugoku-np.co.jp
 chugokubank.co.jp
 chuizi.net
 chuneo.xyz
@@ -6163,6 +6170,7 @@ cnet.co.kr
 cnet.com
 cnet.de
 cnetfrance.fr
+cnews.com.tw
 cnineu.com
 cnivogue.com.au
 cnix-gov-cn.com
@@ -7341,6 +7349,7 @@ diabrowser.engineering
 dialga.com
 dialogflow.com
 diamantewebcam.com
+diamond.jp
 diamondgirls.co.uk
 diamondgirlstudio.com
 dianapost.com
@@ -11053,6 +11062,7 @@ globaledu.org
 globaljihad.net
 globalmediaoutreach.com
 globalmuseumoncommunism.org
+globalnewstv.com.tw
 globalrescue.net
 globalriskregulator.com
 globalsecurity.org
@@ -11741,6 +11751,7 @@ gumroad.com
 gumtree.sg
 gun-world.net
 gunmabank.co.jp
+gunosy.com
 gunsamerica.com
 gunsandammo.com
 guo.media
@@ -12457,6 +12468,7 @@ hochu.tv
 hockeyapp.net
 hoes.com
 hojemacau.com.mo
+hokkaido-np.co.jp
 hokkoku.co.jp
 hokuetsubank.co.jp
 hokutobank.co.jp
@@ -13030,6 +13042,7 @@ i-book.com
 i-book.net
 i-cable.com
 i-cablecomm.com
+i-meihua.com
 i-mobile.co.jp
 i-o-u.info
 i-part.com.tw
@@ -14178,6 +14191,7 @@ islamicpluralism.org
 islamtoday.net
 ismaelan.com
 ismalltits.com
+ismedia.jp
 ismprofessional.net
 isnbank.ru
 isnssdk.com
@@ -14310,6 +14324,7 @@ izihost.org
 izles.net
 izlesem.org
 izmirautodeskegitimleri.com
+j-cast.com
 j.mp
 j2objc.org
 jabcomix.com
@@ -14887,6 +14902,7 @@ kamisama-maeda-lab.com
 kamkombank.ru
 kampalaexclusiveescorts.com
 kanald.com.tr
+kanaloco.jp
 kanav.info
 kangye.org
 kankan.today
@@ -15149,6 +15165,7 @@ knowyourmeme.com
 knoxemm.com
 koalaporn.com
 kobbeatssbydredk.com
+kobe-np.co.jp
 kobe-pastel.com
 kobo.com
 kobobooks.com
@@ -15267,6 +15284,7 @@ kyodonews.jp
 kyodonews.net
 kyofun.com
 kyohk.net
+kyoto-np.co.jp
 kyotobank.co.jp
 kyoyue.com
 kyurem.com
@@ -15634,6 +15652,7 @@ livecamclips.com
 livecoin.net
 livedoor.biz
 livedoor.blog
+livedoor.com
 livedoor.jp
 livefilestore.com
 livehdcams.com
@@ -18261,6 +18280,7 @@ newsmax.in
 newsmaxtv.com
 newsnowfox.com
 newspeak.cc
+newspicks.com
 newsprestigenetwork.com.au
 newsprinters.co.uk
 newssyndication.com
@@ -18395,6 +18415,7 @@ niconico.com
 nicoseiga.jp
 nicovideo.jp
 nict.jp
+nifty.com
 nighost.org
 nightclub.eu
 nightlife141.com
@@ -18617,6 +18638,7 @@ niosii.com
 niosii.net
 nipbank.ru
 nirsoft.net
+nishinippon.co.jp
 nishinipponbank.co.jp
 nist.gov
 nitter.cc
@@ -18804,6 +18826,7 @@ ntp.se
 ntrfun.com
 ntten-mg.buzz
 ntu.edu.tw
+ntv.co.jp
 nu-bay.com
 nu.nl
 nu36.vip
@@ -19104,6 +19127,7 @@ okcdn.ru
 okcoin.com
 okex.com
 okinawabank.co.jp
+okinawatimes.co.jp
 okiwine.jp
 okk.tw
 okkisokuho.com
@@ -20150,6 +20174,7 @@ pinterest.uk
 pinterest.vn
 pinterestmail.com
 pintool.com
+pinview.com.tw
 pipii.tv
 piposay.com
 piraattilahti.org
@@ -20806,6 +20831,7 @@ prepsure.com
 presentation.new
 presentationzen.com
 president.ir
+president.jp
 presidentlee.tw
 press.vin
 pressreader.com
@@ -23057,6 +23083,7 @@ slingshot.co.nz
 slinkset.com
 slobodnaevropa.mk
 slotbitches.com
+slownews.com
 slutload.com
 slutmoonbeam.com
 sluts.xyz
@@ -23085,6 +23112,7 @@ smarthide.com
 smartline.com.au
 smartmailcloud.com
 smartnastran.com
+smartnews.com
 smartone.com
 smartoneholdings.com
 smartonerobotics.com
@@ -24168,6 +24196,7 @@ taiwanncf.org.tw
 taiwannews.com.tw
 taiwanonline.cc
 taiwansex.tw
+taiwantimes.com.tw
 taiwantoday.tw
 taiwantp.net
 taiwantt.org.tw
@@ -24228,6 +24257,7 @@ target
 target.com
 targetimg1.com
 tarkov.com
+taronews.tw
 tascn.com.au
 tasexy.com
 tasexy.top
@@ -24261,6 +24291,7 @@ tbjyt.org
 tbpic.info
 tbrc.org
 tbs-rainbow.org
+tbs.co.jp
 tbsec.org
 tbsmalaysia.org
 tbsn.org
@@ -24458,8 +24489,11 @@ thai69.com
 thaichix.com
 thaicn.com
 thaicuties.com
+thaiexaminer.com
 thaigirls.net
 thaigirls100.net
+thaipbsworld.com
+thaipublica.org
 thanksloyalty.com
 thawte.com
 thawte.de
@@ -24974,6 +25008,7 @@ tokenlon.im
 tokenplus.app
 tokyo-247.com
 tokyo-hot.com
+tokyo-np.co.jp
 tokyo-porn-tube.com
 tokyo-sports.co.jp
 tokyo-tosho.net
@@ -25403,6 +25438,7 @@ tutanota.com
 tutanota.de
 tuvpn.com
 tuzaijidi.com
+tv-tokyo.co.jp
 tv.com
 tvants.com
 tvappstore.net
