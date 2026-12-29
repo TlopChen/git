@@ -10,6 +10,7 @@ partial clone 不下载整仓；本地缓存 TTL 内直接命中，过期自动�
 """
 import json
 import os
+import re
 import subprocess
 import threading
 import time
@@ -23,6 +24,7 @@ PORT = int(os.environ.get("MIRROR_PORT", 18080))
 BIND_ADDR = os.environ.get("MIRROR_BIND", "0.0.0.0")
 
 ALLOWED = json.load(open(os.environ.get("MIRROR_REPOS", os.path.join(BASE, "repos.json"))))
+BRANCH_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._/-]{0,127}$")
 _locks = {}
 _locks_guard = threading.Lock()
 
@@ -72,9 +74,9 @@ def materialize(owner, repo, branch, rel):
         if not os.path.isdir(os.path.join(wd, ".git")):
             git("clone", "--quiet", "--depth", "1", "--filter=blob:none",
                 "--no-checkout", f"git@github.com:{owner}/{repo}.git", wd)
-        git("fetch", "--quiet", "--depth", "1", "origin", branch, cwd=wd)
+        git("fetch", "--quiet", "--depth", "1", "origin", "--", branch, cwd=wd)
         oid = subprocess.run(
-            ["git", "rev-parse", f"FETCH_HEAD:{rel}"], cwd=wd, check=True,
+            ["git", "rev-parse", "--verify", f"FETCH_HEAD:{rel}"], cwd=wd, check=True,
             capture_output=True, timeout=GIT_TIMEOUT, text=True).stdout.strip()
         os.makedirs(os.path.dirname(target), exist_ok=True)
         try:
@@ -151,6 +153,9 @@ class Handler(BaseHTTPRequestHandler):
         rel = "/".join(parts[3:])
         if f"{owner}/{repo}" not in ALLOWED:
             return self.send_body(403, b'{"error": "repo not allowed, edit repos.json"}')
+        if (not BRANCH_RE.match(branch) or ".." in branch or "//" in branch
+                or branch.endswith(("/", "."))):
+            return self.send_body(400, b'{"error": "bad branch"}')
         if any(s in ("", ".", "..") or s.lower() == ".git" for s in rel.split("/")):
             return self.send_body(400, b'{"error": "bad path"}')
 
