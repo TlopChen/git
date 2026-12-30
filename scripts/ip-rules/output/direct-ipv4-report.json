@@ -44,7 +44,7 @@
     "misaka-cn": {
       "addresses": 282341888,
       "prefixes": 3854,
-      "sha256": "2a180e6c32023795146668f4e9a8bfa39bf40c02bac240ef4d8e36b7f847d512",
+      "sha256": "996c4ed73a57b9cae18d651bec370715b2fbe9872e2ab143c9449a72fe3bd18d",
       "unique_addresses": 401979
     }
   },
@@ -54,12 +54,12 @@
       "asns": {
         "51894": {
           "asn": 51894,
-          "fetched_at": 1798582551,
+          "fetched_at": 1798668943,
           "observed_ipv4_prefixes": 2,
           "observed_ipv6_prefixes": 1,
-          "sha256": "1a7867ceab96857e426b825a06a5a2c41a1b5fe4794c9a66edb0b7978513441d",
-          "snapshot_time": "2026-12-29T16:00:00",
-          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1798496150&min_peers_seeing=1"
+          "sha256": "847822ba2971bc09db6136a51a43d77bbe4fdd9548b53c655a356b039eb24b41",
+          "snapshot_time": "2026-12-30T16:00:00",
+          "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS51894&starttime=1798582543&min_peers_seeing=1"
         }
       },
       "ipv6_prefixes_not_imported": 1,
@@ -147,5 +147,7 @@
   },
   "upstream_addresses": 349266868,
   "upstream_prefixes": 5292,
-  "warnings": []
+  "warnings": [
+    "AS53850: TimeoutError: The read operation timed out"
+  ]
 }
