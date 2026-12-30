@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 3 sources (dnsmasq-china-list + Loyalsoldier direct + ChinaDomain), 108964 rules, 2026-12-30 22:30:14
+# cn-domains OxiDNS domain_set from 3 sources (dnsmasq-china-list + Loyalsoldier direct + ChinaDomain), 108964 rules, 2026-12-31 06:00:28
 domain:0.zone
 domain:00.net
 domain:000.link
