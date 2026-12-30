@@ -3,9 +3,6 @@
     "Loyalsoldier/clash-rules": {
       "branch": "release"
     },
-    "blackmatrix7/ios_rule_script": {
-      "branch": "master"
-    },
     "ACL4SSR/ACL4SSR": {
       "branch": "master"
     },
@@ -26,21 +23,15 @@
       "exclude": "input/manual/exclude-blacklist.txt",
       "sources": [
         "Loyalsoldier/clash-rules:gfw.txt",
-        "blackmatrix7/ios_rule_script:rule/Clash/Proxy/Proxy_Domain.txt",
-        "blackmatrix7/ios_rule_script:rule/Surge/OpenAI/OpenAI.list",
-        "blackmatrix7/ios_rule_script:rule/Surge/Claude/Claude.list",
-        "blackmatrix7/ios_rule_script:rule/Surge/Anthropic/Anthropic.list",
-        "blackmatrix7/ios_rule_script:rule/Surge/Gemini/Gemini.list",
         "Loyalsoldier/clash-rules:proxy.txt"
       ],
-      "comment": "代理侧域名(gfw.txt + blackmatrix7 Proxy/AI 源) → FWD 到 DNS 上游并打标 blacklist"
+      "comment": "代理侧域名(gfw.txt + proxy.txt) → FWD 到 DNS 上游并打标 blacklist"
     }
   },
   "cn-domains": {
     "dnsmasq_source": "felixonmars/dnsmasq-china-list:accelerated-domains.china.conf",
     "sources": [
-      "blackmatrix7/ios_rule_script:rule/Clash/ChinaMax/ChinaMax_Classical.yaml",
-      "blackmatrix7/ios_rule_script:rule/Clash/China/China_Classical.yaml",
+      "Loyalsoldier/clash-rules:direct.txt",
       "ACL4SSR/ACL4SSR:Clash/ChinaDomain.list"
     ],
     "manual": "input/manual/manual-cn-domains.txt",

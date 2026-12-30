@@ -78,14 +78,6 @@
       "path": "telegramcidr.txt",
       "min_prefixes": 5,
       "max_prefixes": 500
-    },
-    "blackmatrix7-twitter": {
-      "kind": "list",
-      "repo": "blackmatrix7/ios_rule_script",
-      "ref": "master",
-      "path": "rule/Surge/Twitter/Twitter.list",
-      "min_prefixes": 3,
-      "max_prefixes": 500
     }
   },
   "direct_sources": [
@@ -160,8 +152,7 @@
         "ROS_BLACKLIST"
       ],
       "sources": [
-        "loyalsoldier-telegram",
-        "blackmatrix7-twitter"
+        "loyalsoldier-telegram"
       ],
       "asns": [
         51894
@@ -172,7 +163,13 @@
         "8.8.8.8",
         "8.8.4.4",
         "1.1.1.1",
-        "1.0.0.1"
+        "1.0.0.1",
+        "69.195.160.0/19",
+        "192.133.76.0/22",
+        "199.59.148.0/22",
+        "199.96.56.0/21",
+        "202.160.128.0/22",
+        "209.237.192.0/19"
       ],
       "min_prefixes": 5,
       "max_prefixes": 5000

@@ -45,7 +45,7 @@ scripts/ip-rules/
 | [metowolf/iplist](https://github.com/metowolf/iplist) | `master:data/country/CN.txt` | `cn.rsc`（ROS 表 CN） |
 | [metowolf/iplist](https://github.com/metowolf/iplist) | `master:data/isp/chinatelecom.txt` 等 | `cn-telecom.rsc` / `cn-mobile.rsc` / `cn-unicom.rsc` / `cn-cernet.rsc`（CT/CM/CU/CC） |
 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | `release:telegramcidr.txt` | `blacklist.rsc`：Telegram DC 段 |
-| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | `master:rule/Surge/Twitter/Twitter.list` 的 IP-CIDR | `blacklist.rsc`：Twitter 硬编码段 |
+| 本地固定常量（原 `blackmatrix7/ios_rule_script` Twitter.list 2025-09-28 最后快照） | `sources.json` → `tables.blacklist.extra_cidrs` | `blacklist.rsc`：Twitter 硬编码段（不再依赖已归档上游） |
 | AS51894（RIPE RIS） | `stat.ripe.net` announced-prefixes | `blacklist.rsc`：Mikrotikls 公告段 |
 | AS53850（RIPE RIS） | 同上 | 直连表的整 ASN 例外（速方云） |
 

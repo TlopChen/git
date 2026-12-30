@@ -3,10 +3,9 @@
 
 多源合并，来源见 sources.json 的 cn-domains（加减源只改那一处）:
   1) felixonmars/dnsmasq-china-list  accelerated-domains.china.conf
-  2) blackmatrix7/ios_rule_script    Clash/ChinaMax
-  3) blackmatrix7/ios_rule_script    Clash/China
-  4) ACL4SSR/ACL4SSR                 Clash/ChinaDomain.list
-  5) input/manual/manual-cn-domains.txt 手工补充（domain:/full: 前缀，仓库为权威）
+  2) Loyalsoldier/clash-rules        release:direct.txt
+  3) ACL4SSR/ACL4SSR                 Clash/ChinaDomain.list
+  4) input/manual/manual-cn-domains.txt 手工补充（domain:/full: 前缀，仓库为权威）
 
 语义（勿破坏）:
   后缀 -> domain:example.com   匹配该域及其子域
@@ -111,8 +110,8 @@ if total < MIN_RULES:
 
 tmp = str(DST) + ".tmp"
 with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
-    fh.write("# cn-domains OxiDNS domain_set from 4 sources "
-             "(dnsmasq-china-list + ChinaMax + China + ChinaDomain), %d rules, %s\n"
+    fh.write("# cn-domains OxiDNS domain_set from 3 sources "
+             "(dnsmasq-china-list + Loyalsoldier direct + ChinaDomain), %d rules, %s\n"
              % (total, time.strftime("%F %T")))
     for d in sorted(suffix):
         fh.write("domain:" + d + "\n")

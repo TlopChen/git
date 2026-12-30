@@ -70,8 +70,7 @@
       "prefixes": 22,
       "ros_list": "blacklist",
       "sources": [
-        "loyalsoldier-telegram",
-        "blackmatrix7-twitter"
+        "loyalsoldier-telegram"
       ]
     },
     "cn": {
