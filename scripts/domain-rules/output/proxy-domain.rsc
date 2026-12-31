@@ -1,4 +1,4 @@
-#proxy-domain — 手工 266 条 + 上游 26606 条, 2026-12-31 06:00:15 由 gen_rules.py 生成
+#proxy-domain — 手工 266 条 + 上游 26612 条, 2027-01-01 06:00:19 由 gen_rules.py 生成
 # 后缀域为注册域裸域名，零正则；子域由 match-subdomain=yes 覆盖
 # 精确域(DOMAIN,x)为完全限定 FQDN，match-subdomain=no，仅匹配单个主机名
 # 本脚本整表重建 blacklist，手工域名见 input/manual/manual-blacklist.txt（comment=ros-rules-manual）
@@ -1196,6 +1196,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adpo
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ads-pixiv.net comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=ads-twitter.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adsadvisor.io comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adsbygoogle.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adsense.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adsensecustomsearchads.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=adsenseformobileapps.com comment="ros-rules-auto"
@@ -4198,6 +4199,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=blur
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=blurams.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=blylq.buzz comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=blz-contentstack.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=blzstatic.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bm-bank.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bmdru.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=bmi.ir comment="ros-rules-auto"
@@ -17379,6 +17381,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nude
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudelive.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudematurewomenpics.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudemilfporn.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudeov.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudes7.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudespree.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=nudeteen.org comment="ros-rules-auto"
@@ -19314,6 +19317,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=pros
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=prostores.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=prostudiobeatscybersale.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=prothots.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=protobuf.dev comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=proton.me comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=protondb.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=protonmail.ch comment="ros-rules-auto"
@@ -20519,6 +20523,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scre
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=screenwisetrendspanel.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=screw-my-wife.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scribd.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scriptcat.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scripts-for-ucoz.ru comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scriptspot.com comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=scrolller.com comment="ros-rules-auto"
@@ -25270,6 +25275,7 @@ add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=word
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=wordpress.tv comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=work2icu.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=workatruna.com comment="ros-rules-auto"
+add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=workbuddy.ai comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=workerempowerment.org comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=workers.dev comment="ros-rules-auto"
 add address-list=blacklist forward-to=DNS match-subdomain=yes type=FWD name=workplace.com comment="ros-rules-auto"
