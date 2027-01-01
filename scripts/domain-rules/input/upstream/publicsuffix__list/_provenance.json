@@ -1,9 +1,9 @@
 {
  "public_suffix_list.dat": {
   "branch": "main",
-  "bytes": 347382,
-  "fetched_at": "2026-12-02 06:00:39+0800",
-  "sha256": "457c31334137a1eb0759a4b81c87d0eecd4e1f6d3ee25a05b7c2837cbc2aa7f2",
+  "bytes": 355855,
+  "fetched_at": "2027-01-02 06:00:27+0800",
+  "sha256": "7ecd6f01abce58910eafb7c4c6995ef2110c2bb1c492e25744cc0c9f4546d041",
   "url": "https://raw.githubusercontent.com/publicsuffix/list/main/public_suffix_list.dat"
  }
 }

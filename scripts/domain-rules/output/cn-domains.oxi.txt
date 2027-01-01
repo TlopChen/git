@@ -1,4 +1,4 @@
-# cn-domains OxiDNS domain_set from 3 sources (dnsmasq-china-list + Loyalsoldier direct + ChinaDomain), 108998 rules, 2027-01-01 06:00:35
+# cn-domains OxiDNS domain_set from 3 sources (dnsmasq-china-list + Loyalsoldier direct + ChinaDomain), 109011 rules, 2027-01-02 06:00:44
 domain:0.zone
 domain:00.net
 domain:000.link
@@ -14540,6 +14540,7 @@ domain:bigdatacq.com
 domain:bigdatasafe.org
 domain:bigdatastudy.net
 domain:bigdatawuhan.com
+domain:bigdataxy.com
 domain:bigddg.com
 domain:bige0.com
 domain:bigecko.com
@@ -17652,6 +17653,7 @@ domain:cat-cn.com
 domain:cat898.com
 domain:catalike.com
 domain:catalyst-loading.com
+domain:catarc.tech
 domain:catcat321.com
 domain:catchingdoll.com
 domain:catchyrime.com
@@ -31799,6 +31801,7 @@ domain:ezhousetech.com
 domain:ezhu.com
 domain:ezhun.com
 domain:ezhupei.com
+domain:ezijing.com
 domain:eziot.com
 domain:ezjhw.com
 domain:ezlippi.com
@@ -48348,6 +48351,7 @@ domain:iflying.com
 domain:iflyink.com
 domain:iflyiot.com
 domain:iflynote.com
+domain:iflypix.com
 domain:iflyread.com
 domain:iflyrec.com
 domain:iflyresearch.com
@@ -55459,6 +55463,7 @@ domain:kdcloud.com
 domain:kdclub.net
 domain:kdcnu.com
 domain:kdf.ink
+domain:kdfpy.com
 domain:kdgalaxy.com
 domain:kdgcsoft.com
 domain:kdhaf.com
@@ -55901,6 +55906,8 @@ domain:kingdee-soft.com
 domain:kingdee.com
 domain:kingdee.com.tw
 domain:kingdee.org
+domain:kingdeect.com
+domain:kingdeepay.com
 domain:kingdeestar.com
 domain:kingdeeyun.com
 domain:kingdelgc.com
@@ -63544,6 +63551,7 @@ domain:mingjinglu.com
 domain:mingjiudu.com
 domain:mingjuyoupin.com
 domain:minglian.com
+domain:mingluji.com
 domain:minglunlaw.com
 domain:minglv.cc
 domain:minglv.com
@@ -81890,6 +81898,7 @@ domain:spsb114.com
 domain:spsicloudport.com
 domain:spsisctgroup.com
 domain:spsisncl.com
+domain:spsspro.com
 domain:spst1.com
 domain:spst2.com
 domain:spsy.org
@@ -95749,6 +95758,7 @@ domain:xfadx.com
 domain:xfannix.com
 domain:xfaqwlw.com
 domain:xfb315.com
+domain:xfb365.com
 domain:xfbst.com
 domain:xfcjn.com
 domain:xfcn.com
@@ -98781,6 +98791,7 @@ domain:xundns.net
 domain:xundupdf.com
 domain:xunfan.net
 domain:xunfang.com
+domain:xunfeihealthcare.com
 domain:xunfeivr.com
 domain:xunfeixxj.com
 domain:xungejiang.com
@@ -102047,6 +102058,7 @@ domain:yonho.com
 domain:yonjan.com
 domain:yonkersz.com
 domain:yonlive.com
+domain:yonsuite.com
 domain:yonthin.com
 domain:yonyou.com
 domain:yonyouaud.com
@@ -103322,6 +103334,7 @@ domain:yundaltl.com
 domain:yundangnet.com
 domain:yundaomen.com
 domain:yundasys.com
+domain:yundeeiot.com
 domain:yundianseo.com
 domain:yundiantech.com
 domain:yundingdun.com

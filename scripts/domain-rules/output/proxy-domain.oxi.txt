@@ -1,4 +1,4 @@
-# proxy-domain OxiDNS domain_set, 26878 rules, generated 2027-01-01 06:00:19
+# proxy-domain OxiDNS domain_set, 26879 rules, generated 2027-01-02 06:00:27
 domain:000webhost.com
 domain:01.org
 domain:02weqj32.com
@@ -23163,6 +23163,7 @@ domain:tsukubabank.co.jp
 domain:tsumino.com
 domain:tsundora.com
 domain:tsyum.com
+domain:tt.ru
 domain:tt1069.com
 domain:ttcdn-us.com
 domain:ttl.com.tw
