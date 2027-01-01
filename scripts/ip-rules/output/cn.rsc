@@ -1,4 +1,4 @@
-#cn — 5360 条, 2027-01-01 06:15:43 由 ip-rules/gen_direct.py 生成
+#cn — 5361 条, 2027-01-02 06:15:47 由 ip-rules/gen_direct.py 生成
 # ROS 拉取: /tool fetch url="http://192.168.40.1:18080/ros/cn.rsc" mode=http
 #         /import file-name=cn.rsc
 /ip firewall address-list
@@ -660,7 +660,8 @@ add list=CN address=43.249.132.0/22
 add list=CN address=43.249.136.0/22
 add list=CN address=43.249.144.0/20
 add list=CN address=43.249.160.0/21
-add list=CN address=43.249.168.0/22
+add list=CN address=43.249.169.0/24
+add list=CN address=43.249.170.0/23
 add list=CN address=43.249.192.0/22
 add list=CN address=43.249.236.0/22
 add list=CN address=43.250.4.0/22

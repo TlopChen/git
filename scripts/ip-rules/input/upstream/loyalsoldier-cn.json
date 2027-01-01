@@ -1,10 +1,10 @@
 {
-  "commit": "200682ce499759f25d15cc8b09983596fef74a9b",
-  "commit_time": 1798670143,
-  "fetched_at": 1798755321,
+  "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+  "commit_time": 1798756526,
+  "fetched_at": 1798841724,
   "path": "cncidr.txt",
   "ref": "release",
   "repo": "Loyalsoldier/clash-rules",
-  "sha256": "eddef7d5417f8cbd08e1fce4845f90c1d5e8e40e402d616af452be410590cad9",
-  "url": "https://github.com/Loyalsoldier/clash-rules/blob/200682ce499759f25d15cc8b09983596fef74a9b/cncidr.txt"
+  "sha256": "311bd2c59985c41f23e7e25ca09b83add9864a81827fe1840cbfb3914ad16a84",
+  "url": "https://github.com/Loyalsoldier/clash-rules/blob/a893f65ecee1e57651bbabe38aaff1ae9a75ec74/cncidr.txt"
 }

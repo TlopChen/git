@@ -1,10 +1,10 @@
 {
-  "commit": "200682ce499759f25d15cc8b09983596fef74a9b",
-  "commit_time": 1798670143,
-  "fetched_at": 1798755343,
+  "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+  "commit_time": 1798756526,
+  "fetched_at": 1798841747,
   "path": "telegramcidr.txt",
   "ref": "release",
   "repo": "Loyalsoldier/clash-rules",
   "sha256": "4672b9e1e3eb181c453c4d391b54acebd34a2818ec64befc76c0d7e7283693c0",
-  "url": "https://github.com/Loyalsoldier/clash-rules/blob/200682ce499759f25d15cc8b09983596fef74a9b/telegramcidr.txt"
+  "url": "https://github.com/Loyalsoldier/clash-rules/blob/a893f65ecee1e57651bbabe38aaff1ae9a75ec74/telegramcidr.txt"
 }
